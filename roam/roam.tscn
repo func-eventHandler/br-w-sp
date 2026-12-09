@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://roam/roam.gd" id="1"]
+
+[node name="FreeRoam" type="Node3D" groups=["br4_gameplay"]]
+script = ExtResource("1")
+

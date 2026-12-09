@@ -1,0 +1,370 @@
+{
+  "AutoGunMuzzleFlash": [
+    {
+      "texture": "ParticleExplosionLarge_Texture.png",
+      "tiles": [
+        8,
+        8
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        1.2,
+        1.2
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.609
+      ]
+    }
+  ],
+  "HeavyMachineGunMuzzleFlash": [
+    {
+      "texture": "ParticleExplosionLarge_Texture.png",
+      "tiles": [
+        8,
+        8
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        1.2,
+        1.2
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.609
+      ]
+    },
+    {
+      "texture": "ParticleExplosion7_Texture.png",
+      "tiles": [
+        4,
+        4
+      ],
+      "life": [
+        0.075,
+        0.075
+      ],
+      "size": [
+        0.6,
+        1.0
+      ],
+      "speed": [
+        0.1,
+        0.1
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        1.0
+      ]
+    }
+  ],
+  "MachineGunMuzzleFlash": [
+    {
+      "texture": "ParticleExplosionLarge_Texture.png",
+      "tiles": [
+        8,
+        8
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        1.2,
+        1.2
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.609
+      ]
+    }
+  ],
+  "MainGunMuzzleFlash": [
+    {
+      "texture": "ParticleExplosion5_Texture.png",
+      "tiles": [
+        8,
+        4
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        8.0,
+        8.0
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.603
+      ]
+    },
+    {
+      "texture": "ParticleSmoke5_Texture.png",
+      "tiles": [
+        8,
+        4
+      ],
+      "life": [
+        0.2,
+        0.2
+      ],
+      "size": [
+        8.0,
+        8.0
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ]
+    }
+  ],
+  "MiniGunMuzzleFlash": [
+    {
+      "texture": "ParticleExplosionLarge_Texture.png",
+      "tiles": [
+        8,
+        8
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        1.2,
+        1.2
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.609
+      ]
+    },
+    {
+      "texture": "Fire_Texture.png",
+      "tiles": [
+        1,
+        1
+      ],
+      "life": [
+        0.05,
+        0.225
+      ],
+      "size": [
+        0.05,
+        0.05
+      ],
+      "speed": [
+        0.0,
+        18.0
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "RocketsTurretMuzzleFlash": [
+    {
+      "texture": "ParticleExplosionLarge_Texture.png",
+      "tiles": [
+        8,
+        8
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        1.2,
+        1.2
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.609
+      ]
+    }
+  ],
+  "RoofTurretFlakMuzzleFlash": [
+    {
+      "texture": "ParticleExplosion5_Texture.png",
+      "tiles": [
+        8,
+        4
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        1.2,
+        1.2
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.603
+      ]
+    }
+  ],
+  "ShotGunMuzzleFlash": [
+    {
+      "texture": "ParticleExplosionLarge_Texture.png",
+      "tiles": [
+        8,
+        8
+      ],
+      "life": [
+        0.1,
+        0.35
+      ],
+      "size": [
+        0.1,
+        1.5
+      ],
+      "speed": [
+        0.0,
+        0.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.609
+      ]
+    },
+    {
+      "texture": "Fire_Texture.png",
+      "tiles": [
+        1,
+        1
+      ],
+      "life": [
+        0.1,
+        0.2
+      ],
+      "size": [
+        0.05,
+        0.05
+      ],
+      "speed": [
+        3.0,
+        9.0
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "SmallTurretMuzzleFlash": [
+    {
+      "texture": "ParticleExplosion5_Texture.png",
+      "tiles": [
+        8,
+        4
+      ],
+      "life": [
+        0.1,
+        0.1
+      ],
+      "size": [
+        8.0,
+        8.0
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        0.7058823,
+        0.396325,
+        0.2283737,
+        0.603
+      ]
+    },
+    {
+      "texture": "ParticleSmoke5_Texture.png",
+      "tiles": [
+        8,
+        4
+      ],
+      "life": [
+        0.2,
+        0.2
+      ],
+      "size": [
+        8.0,
+        8.0
+      ],
+      "speed": [
+        25.0,
+        25.0
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0,
+        0.5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://da1skvup4jxgu"]
+
+[ext_resource type="Script" uid="uid://i1i1kubcvq2l" path="res://fps.gd" id="1_3w8p6"]
+[ext_resource type="FontFile" uid="uid://bfbd0fl072ygv" path="res://frontend/fonts/Bebas.ttf" id="1_pkv5w"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_o3rug"]
+font = ExtResource("1_pkv5w")
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label"]
+top_level = true
+light_mask = 0
+z_index = 4096
+z_as_relative = false
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(1, 0.5)
+label_settings = SubResource("LabelSettings_o3rug")
+script = ExtResource("1_3w8p6")

@@ -1,0 +1,72 @@
+{
+  "Default": {
+    "blast_damage": 10.0,
+    "inner_radius": 5.0,
+    "outer_radius": 10.0
+  },
+  "AmmoCrateExplosive": {
+    "blast_damage": 15.0,
+    "inner_radius": 3.0,
+    "outer_radius": 12.0
+  },
+  "CrateBigExplosive": {
+    "blast_damage": 15.0,
+    "inner_radius": 5.0,
+    "outer_radius": 15.0
+  },
+  "CrateSmallExplosive": {
+    "blast_damage": 10.0,
+    "inner_radius": 2.0,
+    "outer_radius": 10.0
+  },
+  "GasTankExplosive": {
+    "blast_damage": 30.0,
+    "inner_radius": 8.0,
+    "outer_radius": 20.0
+  },
+  "OilDrumExplosive": {
+    "blast_damage": 10.0,
+    "inner_radius": 2.0,
+    "outer_radius": 10.0
+  },
+  "SamSite": {
+    "blast_damage": 30.0,
+    "inner_radius": 8.0,
+    "outer_radius": 20.0
+  },
+  "SeaMineExplosive": {
+    "blast_damage": 30.0,
+    "inner_radius": 8.0,
+    "outer_radius": 20.0
+  },
+  "SeaOilDrumExplosive": {
+    "blast_damage": 10.0,
+    "inner_radius": 2.0,
+    "outer_radius": 10.0
+  },
+  "TruckExplosive": {
+    "blast_damage": 30.0,
+    "inner_radius": 8.0,
+    "outer_radius": 20.0
+  },
+  "TruckTankerExplosive": {
+    "blast_damage": 30.0,
+    "inner_radius": 8.0,
+    "outer_radius": 20.0
+  },
+  "VendingMachine": {
+    "blast_damage": 10.0,
+    "inner_radius": 2.0,
+    "outer_radius": 10.0
+  },
+  "DefaultTraffic": {
+    "blast_damage": 20.0,
+    "inner_radius": 5.0,
+    "outer_radius": 10.0
+  },
+  "ArmoredTruckTraffic": {
+    "blast_damage": 30.0,
+    "inner_radius": 8.0,
+    "outer_radius": 20.0
+  }
+}

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bc3ho6i8qfhsa"
+path="res://.godot/imported/Grenade.obj-eec22479e3d2ff9f4d6d3a3d5c517e01.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Grenade.obj-eec22479e3d2ff9f4d6d3a3d5c517e01.mesh"]
+
+source_file="res://race/models/Grenade.obj"
+dest_files=["res://.godot/imported/Grenade.obj-eec22479e3d2ff9f4d6d3a3d5c517e01.mesh", "res://.godot/imported/Grenade.obj-eec22479e3d2ff9f4d6d3a3d5c517e01.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

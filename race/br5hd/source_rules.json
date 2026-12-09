@@ -1,0 +1,1422 @@
+{
+  "Weapons": {
+    "MachineGun": {
+      "level": 1,
+      "cost": 2500,
+      "name": "Machinegun",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 1,
+      "rof": 8,
+      "muzzleFlash": "MachineGunMuzzleFlash",
+      "lightFlash": "MuzzleFlash",
+      "projectile": "MachineGunBullet"
+    },
+    "HeavyMachineGun": {
+      "level": 2,
+      "cost": 3500,
+      "name": "Heavy Machinegun",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 1,
+      "rof": 6,
+      "muzzleFlash": "HeavyMachineGunMuzzleFlash",
+      "lightFlash": "MuzzleFlash",
+      "projectile": "HeavyMachineGunBullet"
+    },
+    "FlameThrower": {
+      "level": 3,
+      "cost": 5000,
+      "name": "Flamethrower",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 1,
+      "rof": 2,
+      "damage": 4.5
+    },
+    "ShotGun": {
+      "level": 6,
+      "cost": 7500,
+      "name": "Shotgun",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 5,
+      "rof": 15,
+      "muzzleFlash": "ShotGunMuzzleFlash",
+      "lightFlash": "MuzzleFlash",
+      "projectile": "ShotGunBullet",
+      "spread": 4.5
+    },
+    "MiniGun": {
+      "level": 8,
+      "cost": 10000,
+      "name": "Minigun",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 1,
+      "rof": 3,
+      "muzzleFlash": "MiniGunMuzzleFlash",
+      "lightFlash": "MuzzleFlash",
+      "projectile": "MiniGunBullet",
+      "charge": 10
+    },
+    "Laser": {
+      "level": 10,
+      "cost": 12500,
+      "name": "Laser",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 30,
+      "damage": 10
+    },
+    "RailGun": {
+      "level": 14,
+      "cost": 15000,
+      "name": "Railgun",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 30,
+      "damage": 250
+    },
+    "EnergyGun": {
+      "level": 18,
+      "cost": 20000,
+      "name": "Energygun",
+      "type": "Primary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 45,
+      "projectile": "EnergyBall"
+    },
+    "RocketLauncher": {
+      "level": 1,
+      "cost": 7500,
+      "name": "Rocket Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 250,
+      "ammoCost": 12,
+      "rof": 10,
+      "muzzleFlash": "None",
+      "projectile": "Rocket"
+    },
+    "GrenadeLauncher": {
+      "level": 2,
+      "cost": 8500,
+      "name": "Grenade Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 250,
+      "ammoCost": 14,
+      "rof": 15,
+      "muzzleFlash": "None",
+      "projectile": "Grenade"
+    },
+    "MineLayer": {
+      "level": 3,
+      "cost": 10000,
+      "name": "Mine Layer",
+      "type": "Secondary",
+      "role": "Defensive",
+      "location": [
+        "rear"
+      ],
+      "range": 30,
+      "ammoCost": 25,
+      "rof": 15,
+      "muzzleFlash": "None",
+      "projectile": "Mine"
+    },
+    "MissileLauncher": {
+      "level": 5,
+      "cost": 15000,
+      "name": "Missile Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 350,
+      "ammoCost": 18,
+      "rof": 15,
+      "muzzleFlash": "None",
+      "projectile": "Missile"
+    },
+    "CaltropDeployer": {
+      "level": 7,
+      "cost": 10000,
+      "name": "Caltrop Deployer",
+      "type": "Secondary",
+      "role": "Defensive",
+      "location": [
+        "rear"
+      ],
+      "range": 40,
+      "ammoCost": 50,
+      "rof": 30,
+      "projectile": "Caltrop",
+      "amount": 5
+    },
+    "CargoRockets": {
+      "level": 8,
+      "cost": 12500,
+      "name": "Cargo Rocket Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 250,
+      "ammoCost": 5,
+      "rof": 10,
+      "muzzleFlash": "None",
+      "projectile": "CargoRocket"
+    },
+    "StrikerLauncher": {
+      "level": 11,
+      "cost": 17500,
+      "name": "Striker Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 100,
+      "ammoCost": 12,
+      "rof": 3,
+      "muzzleFlash": "None",
+      "projectile": "Striker"
+    },
+    "MiniGunDeployer": {
+      "level": 12,
+      "cost": 25000,
+      "name": "MiniGun Turret",
+      "type": "Secondary",
+      "role": "Defensive",
+      "location": [
+        "rear"
+      ],
+      "range": 150,
+      "ammoCost": 100,
+      "rof": 50,
+      "muzzleFlash": "None",
+      "turret": "MiniGunTurret"
+    },
+    "FuelAirRPGs": {
+      "level": 14,
+      "cost": 30000,
+      "name": "Fuel Air Rocket Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 250,
+      "ammoCost": 100,
+      "rof": 20,
+      "muzzleFlash": "None",
+      "projectile": "FuelAirRPG"
+    },
+    "RocketsDeployer": {
+      "level": 16,
+      "cost": 35000,
+      "name": "Rocket Turret",
+      "type": "Secondary",
+      "role": "Defensive",
+      "location": [
+        "rear"
+      ],
+      "range": 150,
+      "ammoCost": 125,
+      "rof": 50,
+      "muzzleFlash": "None",
+      "turret": "RocketsTurret"
+    },
+    "HomingMissiles": {
+      "level": 17,
+      "cost": 40000,
+      "name": "Homing Missile Launcher",
+      "type": "Secondary",
+      "role": "Offensive",
+      "location": [
+        "front",
+        "left",
+        "right",
+        "top",
+        "bottom"
+      ],
+      "range": 250,
+      "ammoCost": 40,
+      "rof": 15,
+      "muzzleFlash": "None",
+      "projectile": "HomingMissile"
+    },
+    "LaserDeployer": {
+      "level": 19,
+      "cost": 45000,
+      "name": "Laser Turret",
+      "type": "Secondary",
+      "role": "Defensive",
+      "location": [
+        "rear"
+      ],
+      "range": 150,
+      "ammoCost": 150,
+      "rof": 85,
+      "muzzleFlash": "None",
+      "turret": "LaserTurret"
+    },
+    "RoofTurretMachineGun": {
+      "level": 4,
+      "cost": 30000,
+      "name": "Machinegun Roof Turret",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 100,
+      "rof": 3,
+      "muzzleFlash": "MachineGunMuzzleFlash",
+      "lightFlash": "MuzzleFlash",
+      "projectile": "MachineGunBullet"
+    },
+    "RoofTurretStickyMines": {
+      "level": 9,
+      "cost": 50000,
+      "name": "Stickymines Roof Turret",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 100,
+      "rof": 10,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "projectile": "RoofTurretStickyMine"
+    },
+    "DFA": {
+      "level": 13,
+      "cost": 75000,
+      "name": "DFA",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 300,
+      "rof": 1
+    },
+    "RoofTurretFlak": {
+      "level": 15,
+      "cost": 100000,
+      "name": "Flak Roof Turret",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 80,
+      "rof": 12,
+      "muzzleFlash": "RoofTurretFlakMuzzleFlash",
+      "lightFlash": "None",
+      "projectile": "RoofTurretFlak"
+    },
+    "RoofTurretRockets": {
+      "level": 18,
+      "cost": 125000,
+      "name": "Rockets Roof Turret",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 100,
+      "rof": 6,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "projectile": "RoofTurretRocket"
+    },
+    "Redeemer": {
+      "level": 20,
+      "cost": 1000000,
+      "name": "Redeemer",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 300,
+      "rof": 1
+    },
+    "FireTrail": {
+      "level": -1,
+      "cost": 0,
+      "name": "Fire Nitro",
+      "type": "Special",
+      "role": "Defensive",
+      "location": [
+        "special"
+      ],
+      "range": 50,
+      "rof": 1,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "damage": 5
+    },
+    "Flamer": {
+      "level": -1,
+      "cost": 0,
+      "name": "Backfire",
+      "type": "Special",
+      "role": "Defensive",
+      "location": [
+        "special"
+      ],
+      "range": 30,
+      "rof": 1,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "damage": 5
+    },
+    "BarrelLauncher": {
+      "level": -1,
+      "cost": 0,
+      "name": "Barrel Launcher",
+      "type": "Special",
+      "role": "Defensive",
+      "location": [
+        "special"
+      ],
+      "range": 60,
+      "rof": 10,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "projectile": "Barrel"
+    },
+    "RearStriker": {
+      "level": -1,
+      "cost": 0,
+      "name": "Rear Striker",
+      "type": "Special",
+      "role": "Defensive",
+      "location": [
+        "special"
+      ],
+      "range": 30,
+      "rof": 3,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "projectile": "Striker"
+    },
+    "MainGun": {
+      "level": -1,
+      "cost": 0,
+      "name": "Main Gun",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 80,
+      "rof": 10,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "projectile": "Shell"
+    },
+    "AutoGuns": {
+      "level": -1,
+      "cost": 0,
+      "name": "Auto Guns",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 80,
+      "rof": 5,
+      "muzzleFlash": "None",
+      "lightFlash": "MuzzleFlash",
+      "projectile": "AutoGunBullet"
+    },
+    "MobileRedeemer": {
+      "level": -1,
+      "cost": 0,
+      "name": "Mobile Redeemer",
+      "type": "Special",
+      "role": "Offensive",
+      "location": [
+        "special"
+      ],
+      "range": 300,
+      "rof": 1,
+      "muzzleFlash": "None",
+      "lightFlash": "None",
+      "projectile": "MobileRedeemer"
+    }
+  },
+  "Projectiles": {
+    "MachineGunBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 5.0,
+      "strength": 1.0
+    },
+    "HeavyMachineGunBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 6.0,
+      "strength": 1.0
+    },
+    "ShotGunBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 7.0,
+      "strength": 1.0
+    },
+    "MiniGunBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 6.0,
+      "strength": 1.0
+    },
+    "EnergyBall": {
+      "prefab": "EnergyBall",
+      "script": "EnergyBall",
+      "lifeTime": 3.3,
+      "speed": 87.0,
+      "damage": 65.0,
+      "strength": 1.0,
+      "pulseScale": 3.75,
+      "pulseScaleDrag": 0.1,
+      "blastMultiplier": 10.0
+    },
+    "Rocket": {
+      "prefab": "Rocket",
+      "script": "Rocket",
+      "lifeTime": 4.0,
+      "speed": 120.0,
+      "damage": 16.0,
+      "strength": 1.0,
+      "trail": "RocketTrail",
+      "explosion": "Rocket",
+      "areaDamage": "Rocket"
+    },
+    "Grenade": {
+      "prefab": "Grenade",
+      "script": "Grenade",
+      "lifeTime": 1.5,
+      "speed": 80.0,
+      "damage": 12.0,
+      "strength": 1.0,
+      "trail": "GrenadeTrail",
+      "explosion": "Grenade",
+      "areaDamage": "Grenade"
+    },
+    "Mine": {
+      "prefab": "Mine",
+      "script": "Mine",
+      "lifeTime": 30.0,
+      "speed": 0.0,
+      "damage": 15.0,
+      "strength": 1.0,
+      "trail": "None",
+      "explosion": "Mine",
+      "areaDamage": "Mine",
+      "detonationRange": 3.0
+    },
+    "Missile": {
+      "prefab": "Missile",
+      "script": "Missile",
+      "lifeTime": 4.0,
+      "speed": 90.0,
+      "damage": 20.0,
+      "strength": 1.0,
+      "trail": "MissileTrail",
+      "explosion": "Missile",
+      "areaDamage": "Missile"
+    },
+    "Caltrop": {
+      "prefab": "Caltrop",
+      "script": "Caltrop",
+      "lifeTime": 10.0,
+      "speed": 0.0,
+      "damage": 10.0,
+      "strength": 1.0,
+      "trail": "None",
+      "explosion": "Caltrop",
+      "areaDamage": "Caltrop",
+      "detonationRange": 2.0
+    },
+    "CargoRocket": {
+      "prefab": "CargoRocket",
+      "script": "CargoRocket",
+      "lifeTime": 3.0,
+      "speed": 150.0,
+      "damage": 20.0,
+      "strength": 1.0,
+      "trail": "CargoRocketTrail",
+      "explosion": "CargoRocket",
+      "areaDamage": "CargoRocket",
+      "burstPower": 2500,
+      "burstDecay": 0.91,
+      "burstLife": 1.15
+    },
+    "Striker": {
+      "prefab": "Striker",
+      "script": "Striker",
+      "lifeTime": 4.0,
+      "speed": 150.0,
+      "damage": 16.0,
+      "strength": 1.0,
+      "trail": "StrikerTrail",
+      "explosion": "Striker",
+      "areaDamage": "Striker"
+    },
+    "FuelAirRPG": {
+      "prefab": "FuelAirRPG",
+      "script": "FuelAirRPG",
+      "lifeTime": 4.0,
+      "speed": 120.0,
+      "damage": 150.0,
+      "strength": 1.0,
+      "trail": "FuelAirRPGTrail",
+      "explosion": "FuelAirRPG",
+      "areaDamage": "FuelAirRPG"
+    },
+    "HomingMissile": {
+      "prefab": "HomingMissile",
+      "script": "HomingMissile",
+      "lifeTime": 4.0,
+      "speed": 105.0,
+      "damage": 28.0,
+      "strength": 1.0,
+      "trail": "HomingMissileTrail",
+      "explosion": "HomingMissile",
+      "areaDamage": "HomingMissile"
+    },
+    "MiniGunTurretBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 1.5,
+      "strength": 1.0
+    },
+    "RocketsTurretRocket": {
+      "prefab": "Rocket",
+      "script": "Rocket",
+      "lifeTime": 4.0,
+      "speed": 120.0,
+      "damage": 16.0,
+      "strength": 1.0,
+      "trail": "RocketTrail",
+      "explosion": "Rocket",
+      "areaDamage": "Rocket"
+    },
+    "RoofTurretStickyMine": {
+      "prefab": "RoofTurretStickyMine",
+      "script": "RoofTurretStickyMine",
+      "lifeTime": 4.0,
+      "speed": 127.5,
+      "damage": 20.0,
+      "strength": 1.0,
+      "trail": "None",
+      "explosion": "RoofTurretStickyMine",
+      "areaDamage": "RoofTurretStickyMine"
+    },
+    "DFA": {
+      "prefab": "DFAMissile",
+      "script": "DFAMissile",
+      "lifeTime": 12.5,
+      "speed": 36.0,
+      "damage": 225.0,
+      "strength": 1.0,
+      "trail": "DFAMissileTrail",
+      "explosion": "DFAMissile",
+      "areaDamage": "DFAMissile",
+      "boostMultiplier": 3.0
+    },
+    "RoofTurretFlak": {
+      "prefab": "RoofTurretFlakTrail",
+      "script": "RoofTurretFlakShell",
+      "lifeTime": -1.0,
+      "speed": 0.0,
+      "damage": 15.0,
+      "strength": 1.0,
+      "trail": "None",
+      "explosion": "RoofTurretFlak",
+      "areaDamage": "RoofTurretFlak",
+      "detonationRange": 100.0
+    },
+    "RoofTurretRocket": {
+      "prefab": "RoofTurretRocket",
+      "script": "RoofTurretRocket",
+      "lifeTime": 4.0,
+      "speed": 127.5,
+      "damage": 15.0,
+      "strength": 1.0,
+      "trail": "RoofTurretRocketTrail",
+      "explosion": "RoofTurretRocket",
+      "areaDamage": "RoofTurretRocket"
+    },
+    "Redeemer": {
+      "prefab": "RedeemerMissile",
+      "script": "RedeemerMissile",
+      "lifeTime": 20.0,
+      "speed": 60.0,
+      "damage": 300.0,
+      "strength": 1.0,
+      "trail": "RedeemerMissileTrail",
+      "explosion": "RedeemerMissile",
+      "areaDamage": "RedeemerMissile"
+    },
+    "Barrel": {
+      "prefab": "Barrel",
+      "script": "Barrel",
+      "lifeTime": 2.5,
+      "speed": 0.0,
+      "damage": 50.0,
+      "strength": 1.0,
+      "trail": "BarrelFire",
+      "explosion": "Barrel",
+      "areaDamage": "Barrel"
+    },
+    "Shell": {
+      "prefab": "Shell",
+      "script": "Shell",
+      "lifeTime": 3.0,
+      "speed": 240.0,
+      "damage": 50.0,
+      "strength": 1.0,
+      "trail": "RocketTrail",
+      "explosion": "Shell",
+      "areaDamage": "Shell"
+    },
+    "MobileRedeemer": {
+      "prefab": "MobileRedeemerMissile",
+      "script": "RedeemerMissile",
+      "lifeTime": 20.0,
+      "speed": 60.0,
+      "damage": 1500.0,
+      "strength": 1.0,
+      "trail": "None",
+      "explosion": "RedeemerMissile",
+      "areaDamage": "RedeemerMissile"
+    },
+    "AutoGunBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 4.0,
+      "strength": 1.0
+    },
+    "SmallTurretShell": {
+      "prefab": "Shell",
+      "script": "Shell",
+      "lifeTime": 6.0,
+      "speed": 180.0,
+      "damage": 35.0,
+      "strength": 1.0,
+      "trail": "RocketTrail",
+      "explosion": "Shell",
+      "areaDamage": "Shell"
+    },
+    "SmallTurretMortar": {
+      "prefab": "Shell",
+      "script": "Mortar",
+      "lifeTime": 6.0,
+      "speed": 180.0,
+      "damage": 35.0,
+      "strength": 1.0,
+      "trail": "RocketTrail",
+      "explosion": "Shell",
+      "areaDamage": "Shell"
+    },
+    "BossTurretBullet": {
+      "prefab": "Bullet",
+      "script": "BulletStreak",
+      "lifeTime": -1.0,
+      "speed": -1.0,
+      "damage": 5.0,
+      "strength": 1.0,
+      "explosion": "BossTurretBullet",
+      "areaDamage": "BossTurretBullet"
+    },
+    "BossTurretStriker": {
+      "prefab": "Striker",
+      "script": "Mortar",
+      "lifeTime": 8.0,
+      "speed": 150.0,
+      "damage": 16.0,
+      "strength": 1.0,
+      "trail": "StrikerTrail",
+      "explosion": "BossTurretStriker",
+      "areaDamage": "BossTurretStriker"
+    }
+  },
+  "SpecialWeapons": {
+    "RoofTurretMachineGun": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "RoofTurretStickyMines": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "DFA": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0,
+      "wayPointOffset": [
+        12,
+        17
+      ]
+    },
+    "RoofTurretFlak": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "RoofTurretRockets": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "Redeemer": {
+      "rotateSpeed": [
+        "5.0",
+        "5.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 50.0
+    },
+    "FireTrail": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 10.0,
+      "coolDown": 20.0
+    },
+    "Flamer": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 10.0,
+      "coolDown": 30.0
+    },
+    "BarrelLauncher": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 0.0,
+      "coolDown": 15.0
+    },
+    "RearStriker": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 7.5,
+      "coolDown": 40.0
+    },
+    "MainGun": {
+      "rotateSpeed": [
+        "2.0",
+        "1.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 50.0
+    },
+    "AutoGuns": {
+      "rotateSpeed": [
+        "2.0",
+        "1.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 50.0
+    },
+    "MobileRedeemer": {
+      "rotateSpeed": [
+        "5.0",
+        "5.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 60.0
+    },
+    "AIRoofTurretMachineGun": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "AIRoofTurretStickyMines": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "AIDFA": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 0.0,
+      "coolDown": 50.0,
+      "wayPointOffset": [
+        5,
+        9
+      ]
+    },
+    "AIRoofTurretFlak": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 12.0,
+      "coolDown": 50.0
+    },
+    "AIRoofTurretRockets": {
+      "rotateSpeed": [
+        "4.0",
+        "2.0"
+      ],
+      "duration": 5.0,
+      "coolDown": 20.0
+    },
+    "AIFireTrail": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 5.0,
+      "coolDown": 5.0
+    },
+    "AIFlamer": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 5.0,
+      "coolDown": 5.0
+    },
+    "AIBarrelLauncher": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 5.0,
+      "coolDown": 5.0
+    },
+    "AIRearStriker": {
+      "rotateSpeed": [
+        "0.0",
+        "0.0"
+      ],
+      "duration": 5.5,
+      "coolDown": 5.0
+    },
+    "AIMainGun": {
+      "rotateSpeed": [
+        "2.0",
+        "1.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 15.0
+    },
+    "AIAutoGuns": {
+      "rotateSpeed": [
+        "2.0",
+        "1.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 30.0
+    },
+    "AIMobileRedeemer": {
+      "rotateSpeed": [
+        "5.0",
+        "5.0"
+      ],
+      "duration": 20.0,
+      "coolDown": 50.0
+    }
+  },
+  "AreaDamage": {
+    "Default": {
+      "damage": 10,
+      "minDistance": 5,
+      "maxDistance": 10
+    },
+    "Car": {
+      "damage": 15,
+      "minDistance": 10,
+      "maxDistance": 30
+    },
+    "Rocket": {
+      "damage": 16,
+      "minDistance": 5,
+      "maxDistance": 10
+    },
+    "Missile": {
+      "damage": 20,
+      "minDistance": 6,
+      "maxDistance": 12
+    },
+    "Striker": {
+      "damage": 16,
+      "minDistance": 4,
+      "maxDistance": 8
+    },
+    "CargoRocket": {
+      "damage": 20,
+      "minDistance": 8,
+      "maxDistance": 12
+    },
+    "HomingMissile": {
+      "damage": 28,
+      "minDistance": 10,
+      "maxDistance": 18
+    },
+    "FuelAirRPG": {
+      "damage": 150,
+      "minDistance": 5,
+      "maxDistance": 10
+    },
+    "RoofTurretRocket": {
+      "damage": 15,
+      "minDistance": 5,
+      "maxDistance": 10
+    },
+    "RoofTurretFlak": {
+      "damage": 15,
+      "minDistance": 10,
+      "maxDistance": 15
+    },
+    "RoofTurretStickyMine": {
+      "damage": 20,
+      "minDistance": 10,
+      "maxDistance": 15
+    },
+    "Grenade": {
+      "damage": 12,
+      "minDistance": 8,
+      "maxDistance": 16
+    },
+    "Caltrop": {
+      "damage": 10,
+      "minDistance": 3,
+      "maxDistance": 8
+    },
+    "Mine": {
+      "damage": 15,
+      "minDistance": 5,
+      "maxDistance": 10
+    },
+    "DFAMissile": {
+      "damage": 225,
+      "minDistance": 40,
+      "maxDistance": 60
+    },
+    "RedeemerMissile": {
+      "damage": 300,
+      "minDistance": 40,
+      "maxDistance": 70
+    },
+    "Barrel": {
+      "damage": 50,
+      "minDistance": 10,
+      "maxDistance": 20
+    },
+    "Shell": {
+      "damage": 55,
+      "minDistance": 8,
+      "maxDistance": 18
+    },
+    "TurretShell": {
+      "damage": 35,
+      "minDistance": 6,
+      "maxDistance": 15
+    },
+    "BossTurretBullet": {
+      "damage": 12,
+      "minDistance": 3,
+      "maxDistance": 6
+    },
+    "BossTurretStriker": {
+      "damage": 20,
+      "minDistance": 6,
+      "maxDistance": 12
+    },
+    "BossEngine": {
+      "damage": 0,
+      "minDistance": 1,
+      "maxDistance": 10
+    },
+    "BossLarge": {
+      "damage": 0,
+      "minDistance": 1,
+      "maxDistance": 10
+    },
+    "BossStreak": {
+      "damage": 0,
+      "minDistance": 1,
+      "maxDistance": 10
+    },
+    "BossHull": {
+      "damage": 0,
+      "minDistance": 1,
+      "maxDistance": 10
+    }
+  },
+  "Turrets": {
+    "MiniGunTurret": {
+      "prefab": "MiniGunTurret",
+      "script": "MiniGunTurret",
+      "health": 250,
+      "lifeTime": -1.0,
+      "searchRange": 50.0,
+      "targetSpeed": 0.25,
+      "charge": 15.0,
+      "rof": 5,
+      "ammo": 200,
+      "lifeAfterCollision": 1.5,
+      "projectile": "MiniGunTurretBullet",
+      "lightFlash": "MuzzleFlash"
+    },
+    "RocketsTurret": {
+      "prefab": "RocketsTurret",
+      "script": "RocketsTurret",
+      "health": 250,
+      "lifeTime": -1.0,
+      "searchRange": 70.0,
+      "targetSpeed": 0.25,
+      "charge": 15.0,
+      "rof": 10,
+      "ammo": 20,
+      "lifeAfterCollision": 1.5,
+      "projectile": "RocketsTurretRocket",
+      "lightFlash": "None"
+    },
+    "LaserTurret": {
+      "prefab": "LaserTurret",
+      "script": "LaserTurret",
+      "health": 250,
+      "lifeTime": -1.0,
+      "searchRange": 90.0,
+      "targetSpeed": 0.28,
+      "charge": 25.0,
+      "rof": 80,
+      "ammo": 10,
+      "lifeAfterCollision": 1.5,
+      "damage": 6.0
+    }
+  },
+  "Explosions": {
+    "Rocket": {
+      "prefab": "RocketExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "Grenade": {
+      "prefab": "GrenadeExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "MineGrenadeExplosion",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "Mine": {
+      "prefab": "MineExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "MineGrenadeExplosion",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "Missile": {
+      "prefab": "MissileExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 10.0,
+      "sound": "ExplosionMedium",
+      "range": 150.0,
+      "shake": 0.0
+    },
+    "Caltrop": {
+      "prefab": "CaltropExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "CargoRocket": {
+      "prefab": "CargoRocketExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 6.0,
+      "sound": "ExplosionMedium",
+      "range": 150.0,
+      "shake": 0.0
+    },
+    "Striker": {
+      "prefab": "StrikerExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "FuelAirRPG": {
+      "prefab": "FuelAirExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 0.0,
+      "sound": "None",
+      "range": 200.0,
+      "shake": 0.0
+    },
+    "HomingMissile": {
+      "prefab": "HomingMissileExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 10.0,
+      "sound": "ExplosionMedium",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "Turret": {
+      "prefab": "TurretExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "MineGrenadeExplosion",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "RoofTurretStickyMine": {
+      "prefab": "RoofTurretStickyMineExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 4.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "DFAMissile": {
+      "prefab": "DFA/ArtilleryExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 100.0,
+      "sound": "ExplosionLarge",
+      "range": 500.0,
+      "shake": 2.0
+    },
+    "RoofTurretFlak": {
+      "prefab": "RoofTurretFlakExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 7.5,
+      "sound": "ExplosionMedium",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "RoofTurretRocket": {
+      "prefab": "RoofTurretRocketExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "RedeemerMissile": {
+      "prefab": "RedeemerExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 150.0,
+      "sound": "ExplosionLarge",
+      "range": 500.0,
+      "shake": 2.0
+    },
+    "Shell": {
+      "prefab": "ShellExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 20.0,
+      "sound": "ExplosionMedium",
+      "range": 200.0,
+      "shake": 0.0
+    },
+    "Barrel": {
+      "prefab": "BarrelExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "BossTurretBullet": {
+      "prefab": "RocketExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 5.0,
+      "sound": "ExplosionSmall",
+      "range": 100.0,
+      "shake": 0.0
+    },
+    "BossTurretStriker": {
+      "prefab": "BossStrikerExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 10.0,
+      "sound": "ExplosionMedium",
+      "range": 100.0,
+      "shake": 0.0,
+      "scale": 3.0
+    },
+    "BossCrashLine": {
+      "prefab": "BossCrashLineExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 20.0,
+      "sound": "None",
+      "range": 200.0,
+      "shake": 0.0,
+      "scale": 3.0
+    },
+    "BossNukeHelper": {
+      "prefab": "BossCrashHelperExplosion",
+      "decal": "ExplosionDamage1",
+      "size": 20.0,
+      "sound": "ExplosionLarge",
+      "range": 200.0,
+      "shake": 0.0,
+      "scale": 10.0
+    },
+    "BossBooster": {
+      "prefab": "BoosterDestruction",
+      "decal": "None",
+      "size": 20.0,
+      "sound": "ExplosionLarge",
+      "range": 200.0,
+      "shake": 0.0
+    }
+  }
+}

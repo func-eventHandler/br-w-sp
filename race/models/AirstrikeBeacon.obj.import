@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dykhankr3lqqy"
+path="res://.godot/imported/AirstrikeBeacon.obj-0f84076004159738f47f5b1025a51e07.mesh"
+
+[deps]
+
+files=["res://.godot/imported/AirstrikeBeacon.obj-0f84076004159738f47f5b1025a51e07.mesh"]
+
+source_file="res://race/models/AirstrikeBeacon.obj"
+dest_files=["res://.godot/imported/AirstrikeBeacon.obj-0f84076004159738f47f5b1025a51e07.mesh", "res://.godot/imported/AirstrikeBeacon.obj-0f84076004159738f47f5b1025a51e07.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

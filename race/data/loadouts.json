@@ -1,0 +1,729 @@
+{
+  "Default": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 1,
+    "secondary_clips": 1
+  },
+  "Tank": {
+    "primary": "MiniGun",
+    "secondary": "MainGun",
+    "primary_clips": 10,
+    "secondary_clips": 10
+  },
+  "Taxi": {
+    "primary": "MachineGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 2,
+    "secondary_clips": 3
+  },
+  "Rebel": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 3,
+    "secondary_clips": 2
+  },
+  "Bullet350": {
+    "primary": "MachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 2,
+    "secondary_clips": 2
+  },
+  "ViceV80": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 4,
+    "secondary_clips": 3
+  },
+  "Fennek": {
+    "primary": "DualMiniGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 4,
+    "secondary_clips": 4
+  },
+  "Hound": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 3,
+    "secondary_clips": 3
+  },
+  "PetiteXs": {
+    "primary": "FlameThrower",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 4,
+    "secondary_clips": 3
+  },
+  "PhaserGti": {
+    "primary": "DualMachineGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 2,
+    "secondary_clips": 1
+  },
+  "Police": {
+    "primary": "MachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 3,
+    "secondary_clips": 2
+  },
+  "Rally7": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 4,
+    "secondary_clips": 3
+  },
+  "BigTruck": {
+    "primary": "FlameThrower",
+    "secondary": "MineDeployer",
+    "primary_clips": 4,
+    "secondary_clips": 3
+  },
+  "Sunstorm": {
+    "primary": "DualMachineGun",
+    "secondary": "MineDeployer",
+    "primary_clips": 3,
+    "secondary_clips": 2
+  },
+  "Autobot": {
+    "primary": "Laser",
+    "secondary": "MainGun",
+    "primary_clips": 10,
+    "secondary_clips": 10
+  },
+  "MonsterTruck": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 6,
+    "secondary_clips": 5
+  },
+  "SpeedBoat": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 8,
+    "secondary_clips": 8
+  },
+  "Policeboat": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "Zodiac": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "Stealth": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "Apache": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "AC130": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "Spitfire": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "F22": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 6,
+    "secondary_clips": 6
+  },
+  "Taxi1": {
+    "primary": "MachineGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 4,
+    "secondary_clips": 3
+  },
+  "Taxi2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 1,
+    "secondary_clips": 1
+  },
+  "Taxi3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 1,
+    "secondary_clips": 1
+  },
+  "Taxi4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 1,
+    "secondary_clips": 1
+  },
+  "Tank1": {
+    "primary": "MiniGun",
+    "secondary": "MainGun",
+    "primary_clips": 10,
+    "secondary_clips": 20
+  },
+  "Tank2": {
+    "primary": "MiniGun",
+    "secondary": "MainGun",
+    "primary_clips": 10,
+    "secondary_clips": 20
+  },
+  "Tank3": {
+    "primary": "MiniGun",
+    "secondary": "MainGun",
+    "primary_clips": 10,
+    "secondary_clips": 20
+  },
+  "Tank4": {
+    "primary": "MiniGun",
+    "secondary": "MainGun",
+    "primary_clips": 10,
+    "secondary_clips": 20
+  },
+  "Bullet3501": {
+    "primary": "MachineGun",
+    "secondary": "None",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Bullet3502": {
+    "primary": "DualMachineGun",
+    "secondary": "None",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "Bullet3503": {
+    "primary": "DualMiniGun",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "Bullet3504": {
+    "primary": "DualMiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "Rebel1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Rebel2": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 8,
+    "secondary_clips": 2
+  },
+  "Rebel3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 8,
+    "secondary_clips": 3
+  },
+  "Rebel4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "ViceV801": {
+    "primary": "DualMiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "ViceV802": {
+    "primary": "DualMiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 6,
+    "secondary_clips": 4
+  },
+  "ViceV803": {
+    "primary": "DualMiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 4,
+    "secondary_clips": 2
+  },
+  "ViceV804": {
+    "primary": "DualMiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 4,
+    "secondary_clips": 3
+  },
+  "Fennek1": {
+    "primary": "DualMiniGun",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Fennek2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 8,
+    "secondary_clips": 5
+  },
+  "Fennek3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Fennek4": {
+    "primary": "Laser",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 8,
+    "secondary_clips": 6
+  },
+  "Hound1": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Hound2": {
+    "primary": "FlameThrower",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 10,
+    "secondary_clips": 1
+  },
+  "Hound3": {
+    "primary": "FlameThrower",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 5
+  },
+  "Hound4": {
+    "primary": "Laser",
+    "secondary": "RocketPod",
+    "primary_clips": 20,
+    "secondary_clips": 20
+  },
+  "PetiteXs1": {
+    "primary": "FlameThrower",
+    "secondary": "MineDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "PetiteXs2": {
+    "primary": "DualMachineGun",
+    "secondary": "MineDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "PetiteXs3": {
+    "primary": "FlameThrower",
+    "secondary": "MineDeployer",
+    "primary_clips": 3,
+    "secondary_clips": 2
+  },
+  "PetiteXs4": {
+    "primary": "DualMachineGun",
+    "secondary": "MineDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "PhaserGti1": {
+    "primary": "DualMachineGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "PhaserGti2": {
+    "primary": "MachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "PhaserGti3": {
+    "primary": "DualMachineGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "PhaserGti4": {
+    "primary": "DualMachineGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "Police1": {
+    "primary": "MachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 5
+  },
+  "Police2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 1
+  },
+  "Police3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 1
+  },
+  "Police4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 1
+  },
+  "Rally71": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "Rally72": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "Rally73": {
+    "primary": "FlameThrower",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 5,
+    "secondary_clips": 8
+  },
+  "Rally74": {
+    "primary": "MiniGun",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "BigTruck1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 5
+  },
+  "BigTruck2": {
+    "primary": "FlameThrower",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 10,
+    "secondary_clips": 6
+  },
+  "BigTruck3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 3
+  },
+  "BigTruck4": {
+    "primary": "DualMiniGun",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 10,
+    "secondary_clips": 4
+  },
+  "Sunstorm1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "Sunstorm2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 4
+  },
+  "Sunstorm3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "Sunstorm4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 6,
+    "secondary_clips": 5
+  },
+  "Autobot1": {
+    "primary": "Laser",
+    "secondary": "MainGun",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Autobot2": {
+    "primary": "Laser",
+    "secondary": "MainGun",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Autobot3": {
+    "primary": "Laser",
+    "secondary": "MainGun",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Autobot4": {
+    "primary": "Laser",
+    "secondary": "MainGun",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "MonsterTruck1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 2
+  },
+  "MonsterTruck2": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 20,
+    "secondary_clips": 10
+  },
+  "MonsterTruck3": {
+    "primary": "Laser",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "MonsterTruck4": {
+    "primary": "DualMiniGun",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "SpeedBoat1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "SpeedBoat2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "SpeedBoat3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "SpeedBoat4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Policeboat1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 5
+  },
+  "Policeboat2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "Policeboat3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "Policeboat4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 3
+  },
+  "Zodiac1": {
+    "primary": "DualMachineGun",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Zodiac2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Zodiac3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Zodiac4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Stealth1": {
+    "primary": "Laser",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Stealth2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Stealth3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Stealth4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Apache1": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Apache2": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Apache3": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Apache4": {
+    "primary": "MiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "AC1301": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary2": "AC130AutoGun1",
+    "primary3": "AC130AutoGun2",
+    "primary_clips": 20,
+    "secondary_clips": 20
+  },
+  "AC1302": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "AC1303": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "AC1304": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Spitfire1": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Spitfire2": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 20,
+    "secondary_clips": 10
+  },
+  "Spitfire3": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "Spitfire4": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "F221": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "F222": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "F223": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 5,
+    "secondary_clips": 1
+  },
+  "F224": {
+    "primary": "DualMachineGun",
+    "secondary": "RocketPod",
+    "primary_clips": 510,
+    "secondary_clips": 1
+  },
+  "ViceV80Boss": {
+    "primary": "DualMiniGun",
+    "secondary": "RocketPod",
+    "primary_clips": 10,
+    "secondary_clips": 10
+  },
+  "BigTruckBoss": {
+    "primary": "FlameThrower",
+    "secondary": "MineDeployer",
+    "primary_clips": 10,
+    "secondary_clips": 20
+  },
+  "FennekBoss": {
+    "primary": "DualMiniGun",
+    "secondary": "GrenadeLauncher",
+    "primary_clips": 10,
+    "secondary_clips": 20
+  },
+  "MonsterTruckBoss": {
+    "primary": "FlameThrower",
+    "secondary": "GrenadeDeployer",
+    "primary_clips": 30,
+    "secondary_clips": 10
+  },
+  "AutobotBoss": {
+    "primary": "Laser",
+    "secondary": "MainGun",
+    "primary_clips": 20,
+    "secondary_clips": 20
+  }
+}

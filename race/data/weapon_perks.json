@@ -1,0 +1,145 @@
+{
+  "long_mag": {
+    "name": "Extended belt",
+    "rarity": "Common",
+    "group": "automatic",
+    "description": "A 35% larger magazine feeds 15% more slowly.",
+    "magazine": 1.35,
+    "rate": 0.85
+  },
+  "hot_load": {
+    "name": "Hot loads",
+    "rarity": "Common",
+    "group": "automatic",
+    "description": "A lighter belt fires 25% faster but carries 25% fewer rounds.",
+    "magazine": 0.75,
+    "rate": 1.25
+  },
+  "incendiary": {
+    "name": "Incendiary",
+    "rarity": "Uncommon",
+    "group": "impact",
+    "description": "Hits ignite the target for 4 damage per second for 3 seconds. Magazine capacity drops by 20%.",
+    "magazine": 0.8,
+    "mods": {
+      "burn": 4
+    }
+  },
+  "shock": {
+    "name": "Arc rounds",
+    "rarity": "Rare",
+    "group": "impact",
+    "description": "Hits stun vehicles for 0.7 seconds and electrify explosive props. Carries 25% fewer rounds.",
+    "magazine": 0.75,
+    "mods": {
+      "electric": 0.7
+    }
+  },
+  "explosive": {
+    "name": "Burst rounds",
+    "rarity": "Epic",
+    "group": "impact",
+    "description": "Hits also deal blast damage within 4 metres. Carries 30% fewer rounds.",
+    "magazine": 0.7,
+    "mods": {
+      "blast": true
+    }
+  },
+  "salvage": {
+    "name": "Salvage relay",
+    "rarity": "Legendary",
+    "group": "all",
+    "description": "An ammo pickup also repairs 15 hull points per installed relay. Fits any weapon.",
+    "pickup_repair": 15
+  },
+  "overcharge": {
+    "name": "Overcharge",
+    "rarity": "Mythic",
+    "weapon": "Laser",
+    "description": "Laser only. Hold to bank up to three full charges. Each extra charge consumes ammo and increases peak damage and beam duration."
+  },
+  "progressive": {
+    "name": "Progressive feed",
+    "rarity": "Mythic",
+    "weapon": "MachineGun",
+    "description": "Machine Gun only. Continuous fire ramps from half speed to five times the normal rate over 3 seconds. Releasing the trigger resets it."
+  },
+  "wide_payload": {
+    "name": "Wide payload",
+    "rarity": "Common",
+    "group": "ordnance",
+    "description": "A wider blast reaches 40% farther. Each explosion deals 20% less damage.",
+    "scale": {
+      "inner_radius": 1.4,
+      "outer_radius": 1.4,
+      "blast_damage": 0.8
+    }
+  },
+  "shove": {
+    "name": "Shove rounds",
+    "rarity": "Uncommon",
+    "group": "impact",
+    "description": "Hits push vehicles and loose props away. Magazine capacity drops by 20%.",
+    "magazine": 0.8,
+    "mods": {
+      "knockback": 7
+    }
+  },
+  "bank_shot": {
+    "name": "Bank shot",
+    "rarity": "Rare",
+    "group": "bankable",
+    "description": "Bullets can bounce off two surfaces. The heavier rounds reduce magazine capacity by 20%.",
+    "magazine": 0.8,
+    "mods": {
+      "ricochets": 2
+    }
+  },
+  "slipstream": {
+    "name": "Slipstream capacitor",
+    "rarity": "Epic",
+    "group": "special",
+    "description": "Boosting recharges an inactive roof special at triple speed. The bonus ends when nitrous runs out.",
+    "settings": {
+      "nitro_recharge": 3
+    }
+  },
+  "dead_heat": {
+    "name": "Dead heat",
+    "rarity": "Legendary",
+    "group": "impact",
+    "description": "Below one-third hull health, direct hits deal 50% more damage. Repairing above the threshold switches it off.",
+    "mods": {
+      "redline_damage": 1.5
+    }
+  },
+  "fault_line": {
+    "name": "Fault line",
+    "rarity": "Mythic",
+    "weapon": "MainGun",
+    "description": "Main Gun only. After impact, a second blast erupts at the same spot 0.4 seconds later for 55% of the original blast damage.",
+    "settings": {
+      "echo_delay": 0.4,
+      "echo_damage": 0.55
+    }
+  },
+  "skip_fuse": {
+    "name": "Skip fuse",
+    "rarity": "Mythic",
+    "weapon": "GrenadeLauncher",
+    "description": "Grenade Launcher only. Each distinct bounce adds 35% blast damage, up to three bounces.",
+    "settings": {
+      "bounce_gain": 0.35
+    }
+  },
+  "rail_rhythm": {
+    "name": "Rail rhythm",
+    "rarity": "Mythic",
+    "weapon": "BR5_RailGun",
+    "description": "BR5 Railgun only. Fire a fully charged shot, then charge again within 1.25 seconds for a 0.15-second charge. Releasing early breaks the chain.",
+    "settings": {
+      "rhythm_window": 1.25,
+      "rhythm_charge": 0.15
+    }
+  }
+}

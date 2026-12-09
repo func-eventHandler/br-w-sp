@@ -1,0 +1,556 @@
+{
+  "OrbitalStrikeCannon": {
+    "name": "ORBITAL STRIKE CANNON",
+    "toolkit_slot": "secondary",
+    "designation": "Orbital",
+    "ammo": 1,
+    "range": 500.0,
+    "path_length": 130.0,
+    "thickness": 1.0,
+    "visual_radius": 32.0,
+    "color": "258bff",
+    "inner_radius": 12.0,
+    "outer_radius": 32.0,
+    "blast_damage": 375.0,
+    "sustain_damage": 120.0
+  },
+  "Gunship": {
+    "name": "GUNSHIP",
+    "toolkit_slot": "secondary",
+    "designation": "Gunship",
+    "range": 500.0,
+    "path_length": 130.0,
+    "ammo": 1,
+    "impact_radius": 7.5,
+    "damage": 28.0
+  },
+  "Bomber": {
+    "name": "BOMBER",
+    "toolkit_slot": "secondary",
+    "designation": "Bomber",
+    "range": 500.0,
+    "path_length": 130.0,
+    "ammo": 1,
+    "inner_radius": 7.0,
+    "outer_radius": 17.0,
+    "blast_damage": 160.0
+  },
+  "MachineGun": {
+    "name": "MACHINE GUN",
+    "ammo": 99,
+    "cost": 10000,
+    "rof": 8,
+    "accuracy": 1.0,
+    "damage": [
+      2,
+      4
+    ]
+  },
+  "DualMachineGun": {
+    "name": "DUAL MACHINE GUN",
+    "ammo": 99,
+    "cost": 20000,
+    "rof": 8,
+    "accuracy": 1.0,
+    "damage": [
+      2,
+      4
+    ]
+  },
+  "MiniGun": {
+    "name": "MINI GUN",
+    "ammo": 99,
+    "cost": 35000,
+    "rof": 14,
+    "accuracy": 1.0,
+    "damage": [
+      2,
+      4
+    ],
+    "chargeTime": 0.5
+  },
+  "DualMiniGun": {
+    "name": "DUAL MINI GUN",
+    "ammo": 99,
+    "cost": 70000,
+    "rof": 14,
+    "accuracy": 1.0,
+    "damage": [
+      2,
+      4
+    ],
+    "chargeTime": 0.5
+  },
+  "FlameThrower": {
+    "name": "FLAMETHROWER",
+    "ammo": 99,
+    "cost": 80000,
+    "rof": 0.25,
+    "damage": 2.0
+  },
+  "Laser": {
+    "name": "LASER",
+    "ammo": 99,
+    "cost": 100000,
+    "rof": 0.6,
+    "damage": [
+      0,
+      15
+    ],
+    "chargeTime": 60
+  },
+  "AC130AutoGun1": {
+    "name": "AUTO GUN",
+    "ammo": 99,
+    "cost": 35000,
+    "rof": 14,
+    "accuracy": 1.0,
+    "damage": [
+      2,
+      5
+    ],
+    "chargeTime": 0.5
+  },
+  "AC130AutoGun2": {
+    "name": "AUTO GUN",
+    "ammo": 99,
+    "cost": 35000,
+    "rof": 14,
+    "accuracy": 1.0,
+    "damage": [
+      2,
+      5
+    ],
+    "chargeTime": 0.5
+  },
+  "RocketPod": {
+    "name": "ROCKET POD",
+    "ammo": 12,
+    "cost": 50000,
+    "rof": 3,
+    "accuracy": 1.0,
+    "damage": [
+      20,
+      40
+    ],
+    "blast_damage": 25.0,
+    "inner_radius": 3.0,
+    "outer_radius": 12.0
+  },
+  "MineDeployer": {
+    "name": "MINE LAYER",
+    "ammo": 5,
+    "cost": 60000,
+    "rof": 1,
+    "accuracy": 1.0,
+    "damage": [
+      25,
+      35
+    ],
+    "range": 4.0,
+    "blast_damage": 30.0,
+    "inner_radius": 3.0,
+    "outer_radius": 8.0
+  },
+  "GrenadeDeployer": {
+    "name": "CALTROP",
+    "ammo": 20,
+    "cost": 70000,
+    "rof": 1,
+    "accuracy": 1.0,
+    "damage": [
+      20,
+      30
+    ],
+    "range": 4.0,
+    "blast_damage": 15.0,
+    "inner_radius": 3.0,
+    "outer_radius": 6.0
+  },
+  "GrenadeLauncher": {
+    "name": "GRENADE LAUNCHER",
+    "ammo": 8,
+    "cost": 85000,
+    "rof": 1,
+    "accuracy": 1.0,
+    "damage": [
+      30,
+      40
+    ],
+    "blast_damage": 30.0,
+    "inner_radius": 3.0,
+    "outer_radius": 12.0
+  },
+  "NitroBoost": {
+    "name": "NITRO BOOST",
+    "ammo": 99,
+    "cost": 100000,
+    "rof": 1.8,
+    "accuracy": 1.0,
+    "damage": [
+      0,
+      0
+    ],
+    "blast_damage": 0.0,
+    "inner_radius": 0.0,
+    "outer_radius": 0.0
+  },
+  "AirstrikeLauncher": {
+    "name": "AIRSTRIKE",
+    "ammo": 3,
+    "cost": 200000,
+    "rof": 1,
+    "accuracy": 1.0,
+    "damage": [
+      30,
+      50
+    ],
+    "blast_damage": 30.0,
+    "inner_radius": 3.0,
+    "outer_radius": 15.0
+  },
+  "MainGun": {
+    "name": "MAIN GUN",
+    "ammo": 5,
+    "cost": 0,
+    "rof": 1,
+    "accuracy": 1.0,
+    "damage": [
+      20,
+      40
+    ],
+    "blast_damage": 50.0,
+    "inner_radius": 4.0,
+    "outer_radius": 15.0
+  },
+  "BR5_MachineGun": {
+    "name": "Machinegun (BR5)",
+    "ammo": 100,
+    "cost": 2500,
+    "rof": 3.75,
+    "damage": 5.0,
+    "br5": "MachineGun",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_HeavyMachineGun": {
+    "name": "Heavy Machinegun (BR5)",
+    "ammo": 100,
+    "cost": 3500,
+    "rof": 5.0,
+    "damage": 6.0,
+    "br5": "HeavyMachineGun",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_FlameThrower": {
+    "name": "Flamethrower (BR5)",
+    "ammo": 100,
+    "cost": 5000,
+    "rof": 15.0,
+    "damage": 4.5,
+    "br5": "FlameThrower",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_ShotGun": {
+    "name": "Shotgun (BR5)",
+    "ammo": 100,
+    "cost": 7500,
+    "rof": 2.0,
+    "damage": 7.0,
+    "br5": "ShotGun",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_MiniGun": {
+    "name": "Minigun (BR5)",
+    "ammo": 100,
+    "cost": 10000,
+    "rof": 10.0,
+    "damage": 6.0,
+    "br5": "MiniGun",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_Laser": {
+    "name": "Laser (BR5)",
+    "ammo": 100,
+    "cost": 12500,
+    "rof": 3.0,
+    "damage": 10,
+    "br5": "Laser",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_RailGun": {
+    "name": "Railgun (BR5)",
+    "ammo": 100,
+    "cost": 15000,
+    "rof": 3.0,
+    "damage": 250,
+    "br5": "RailGun",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_EnergyGun": {
+    "name": "Energygun (BR5)",
+    "ammo": 100,
+    "cost": 20000,
+    "rof": 3.0,
+    "damage": 65.0,
+    "br5": "EnergyGun",
+    "range": 100,
+    "toolkit_slot": "primary"
+  },
+  "BR5_RocketLauncher": {
+    "name": "Rocket Launcher (BR5)",
+    "ammo": 250,
+    "cost": 7500,
+    "rof": 3.0,
+    "damage": 16.0,
+    "br5": "RocketLauncher",
+    "range": 250,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_GrenadeLauncher": {
+    "name": "Grenade Launcher (BR5)",
+    "ammo": 250,
+    "cost": 8500,
+    "rof": 2.0,
+    "damage": 12.0,
+    "br5": "GrenadeLauncher",
+    "range": 250,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_MineLayer": {
+    "name": "Mine Layer (BR5)",
+    "ammo": 250,
+    "cost": 10000,
+    "rof": 2.0,
+    "damage": 15.0,
+    "br5": "MineLayer",
+    "range": 30,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_MissileLauncher": {
+    "name": "Missile Launcher (BR5)",
+    "ammo": 250,
+    "cost": 15000,
+    "rof": 2.0,
+    "damage": 20.0,
+    "br5": "MissileLauncher",
+    "range": 350,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_CaltropDeployer": {
+    "name": "Caltrop Deployer (BR5)",
+    "ammo": 250,
+    "cost": 10000,
+    "rof": 1.0,
+    "damage": 10.0,
+    "br5": "CaltropDeployer",
+    "range": 40,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_CargoRockets": {
+    "name": "Cargo Rocket Launcher (BR5)",
+    "ammo": 250,
+    "cost": 12500,
+    "rof": 3.0,
+    "damage": 20.0,
+    "br5": "CargoRockets",
+    "range": 250,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_StrikerLauncher": {
+    "name": "Striker Launcher (BR5)",
+    "ammo": 250,
+    "cost": 17500,
+    "rof": 10.0,
+    "damage": 16.0,
+    "br5": "StrikerLauncher",
+    "range": 100,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_MiniGunDeployer": {
+    "name": "MiniGun Turret (BR5)",
+    "ammo": 250,
+    "cost": 25000,
+    "rof": 0.6,
+    "damage": 1,
+    "br5": "MiniGunDeployer",
+    "range": 150,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_FuelAirRPGs": {
+    "name": "Fuel Air Rocket Launcher (BR5)",
+    "ammo": 250,
+    "cost": 30000,
+    "rof": 1.5,
+    "damage": 150.0,
+    "br5": "FuelAirRPGs",
+    "range": 250,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_RocketsDeployer": {
+    "name": "Rocket Turret (BR5)",
+    "ammo": 250,
+    "cost": 35000,
+    "rof": 0.6,
+    "damage": 1,
+    "br5": "RocketsDeployer",
+    "range": 150,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_HomingMissiles": {
+    "name": "Homing Missile Launcher (BR5)",
+    "ammo": 250,
+    "cost": 40000,
+    "rof": 2.0,
+    "damage": 28.0,
+    "br5": "HomingMissiles",
+    "range": 250,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_LaserDeployer": {
+    "name": "Laser Turret (BR5)",
+    "ammo": 250,
+    "cost": 45000,
+    "rof": 0.35294117647058826,
+    "damage": 1,
+    "br5": "LaserDeployer",
+    "range": 150,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_RoofTurretMachineGun": {
+    "name": "Machinegun Roof Turret (BR5)",
+    "ammo": 250,
+    "cost": 30000,
+    "rof": 10.0,
+    "damage": 5.0,
+    "br5": "RoofTurretMachineGun",
+    "range": 100,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_RoofTurretStickyMines": {
+    "name": "Stickymines Roof Turret (BR5)",
+    "ammo": 250,
+    "cost": 50000,
+    "rof": 3.0,
+    "damage": 20.0,
+    "br5": "RoofTurretStickyMines",
+    "range": 100,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_DFA": {
+    "name": "DFA (BR5)",
+    "ammo": 250,
+    "cost": 75000,
+    "rof": 30.0,
+    "damage": 1,
+    "br5": "DFA",
+    "range": 300,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_RoofTurretFlak": {
+    "name": "Flak Roof Turret (BR5)",
+    "ammo": 250,
+    "cost": 100000,
+    "rof": 2.5,
+    "damage": 15.0,
+    "br5": "RoofTurretFlak",
+    "range": 80,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_RoofTurretRockets": {
+    "name": "Rockets Roof Turret (BR5)",
+    "ammo": 250,
+    "cost": 125000,
+    "rof": 5.0,
+    "damage": 15.0,
+    "br5": "RoofTurretRockets",
+    "range": 100,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_Redeemer": {
+    "name": "Redeemer (BR5)",
+    "ammo": 250,
+    "cost": 1000000,
+    "rof": 30.0,
+    "damage": 1,
+    "br5": "Redeemer",
+    "range": 300,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_FireTrail": {
+    "name": "Fire Nitro (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 30.0,
+    "damage": 5,
+    "br5": "FireTrail",
+    "range": 50,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_Flamer": {
+    "name": "Backfire (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 30.0,
+    "damage": 5,
+    "br5": "Flamer",
+    "range": 30,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_BarrelLauncher": {
+    "name": "Barrel Launcher (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 3.0,
+    "damage": 50.0,
+    "br5": "BarrelLauncher",
+    "range": 60,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_RearStriker": {
+    "name": "Rear Striker (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 10.0,
+    "damage": 16.0,
+    "br5": "RearStriker",
+    "range": 30,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_MainGun": {
+    "name": "Main Gun (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 3.0,
+    "damage": 50.0,
+    "br5": "MainGun",
+    "range": 80,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_AutoGuns": {
+    "name": "Auto Guns (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 6.0,
+    "damage": 4.0,
+    "br5": "AutoGuns",
+    "range": 80,
+    "toolkit_slot": "secondary"
+  },
+  "BR5_MobileRedeemer": {
+    "name": "Mobile Redeemer (BR5)",
+    "ammo": 250,
+    "cost": 0,
+    "rof": 30.0,
+    "damage": 1500.0,
+    "br5": "MobileRedeemer",
+    "range": 300,
+    "toolkit_slot": "secondary"
+  }
+}

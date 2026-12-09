@@ -1,0 +1,158 @@
+{
+  "ammocrateexplosive": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "barrel": {
+	"delete": true,
+	"explode": false,
+	"wood": true,
+	"dust": true
+  },
+  "cratebig": {
+	"delete": true,
+	"explode": false,
+	"wood": true,
+	"dust": true
+  },
+  "cratebigexplosive": {
+	"delete": true,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "cratesmall": {
+	"delete": true,
+	"explode": false,
+	"wood": true,
+	"dust": true
+  },
+  "cratesmallexplosive": {
+	"delete": true,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "gastankexplosive": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "haystack": {
+	"delete": true,
+	"explode": false,
+	"wood": false,
+	"dust": true
+  },
+  "landmarkcity": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "landmarkdesert": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "landmarkjungle": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "landmarksnow": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "landmarkindustrial": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "mountedgun": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "oildrumexplosive": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "pallet": {
+	"delete": true,
+	"explode": false,
+	"wood": true,
+	"dust": true
+  },
+  "samsite": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "sandbag": {
+	"delete": true,
+	"explode": false,
+	"wood": false,
+	"dust": true
+  },
+  "seamineexplosive": {
+	"delete": true,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "seaoildrumexplosive": {
+	"delete": true,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "stopsign": {
+	"delete": true,
+	"explode": false,
+	"wood": true,
+	"dust": true
+  },
+  "truckexplosive": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "trucktankerexplosive": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "vendingmachine": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "defaulttraffic": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  },
+  "armoredtrucktraffic": {
+	"delete": false,
+	"explode": true,
+	"wood": false,
+	"dust": false
+  }
+}

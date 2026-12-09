@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bk853j4lcp1qm"
+path="res://.godot/imported/DualMachineGunMuzzleFlashLeft1.obj-fd3c9a6c3f7b2dbe614dadbd8d0f86aa.mesh"
+
+[deps]
+
+files=["res://.godot/imported/DualMachineGunMuzzleFlashLeft1.obj-fd3c9a6c3f7b2dbe614dadbd8d0f86aa.mesh"]
+
+source_file="res://race/models/DualMachineGunMuzzleFlashLeft1.obj"
+dest_files=["res://.godot/imported/DualMachineGunMuzzleFlashLeft1.obj-fd3c9a6c3f7b2dbe614dadbd8d0f86aa.mesh", "res://.godot/imported/DualMachineGunMuzzleFlashLeft1.obj-fd3c9a6c3f7b2dbe614dadbd8d0f86aa.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,5003 @@
+{
+  "escapeplanvan": {
+    "model": "Transporter", "skin": 1, "health": 150,
+    "textures": {"skin1":"escape_plan_van.png","shadow":"transportershadow_texture.png"},
+    "weapons": {"primary":"None","secondary":"None"}
+  },
+  "tank": {
+    "model": "Tank",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        5,
+        5
+      ],
+      "armor": [
+        8,
+        8
+      ],
+      "handling": [
+        4,
+        4
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        10,
+        10
+      ]
+    },
+    "health": 500,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "MainGun"
+    }
+  },
+  "taxi": {
+    "model": "Taxi",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        1,
+        4
+      ],
+      "armor": [
+        2,
+        5
+      ],
+      "handling": [
+        2,
+        3
+      ],
+      "primary": [
+        2,
+        3
+      ],
+      "secondary": [
+        3,
+        3
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "rebel": {
+    "model": "Rebel",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        5
+      ],
+      "armor": [
+        2,
+        4
+      ],
+      "handling": [
+        3,
+        6
+      ],
+      "primary": [
+        3,
+        5
+      ],
+      "secondary": [
+        2,
+        4
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "bullet350": {
+    "model": "Bullet350",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        4
+      ],
+      "armor": [
+        1,
+        3
+      ],
+      "handling": [
+        1,
+        4
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "secondary": [
+        2,
+        3
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "vicev80": {
+    "model": "ViceV80",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        4,
+        7
+      ],
+      "armor": [
+        3,
+        5
+      ],
+      "handling": [
+        3,
+        6
+      ],
+      "primary": [
+        4,
+        6
+      ],
+      "secondary": [
+        3,
+        5
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "fennek": {
+    "model": "Fennek",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        4,
+        6
+      ],
+      "armor": [
+        5,
+        9
+      ],
+      "handling": [
+        3,
+        6
+      ],
+      "primary": [
+        4,
+        9
+      ],
+      "secondary": [
+        4,
+        8
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "hound": {
+    "model": "Hound",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        5
+      ],
+      "armor": [
+        4,
+        7
+      ],
+      "handling": [
+        3,
+        5
+      ],
+      "primary": [
+        3,
+        5
+      ],
+      "secondary": [
+        3,
+        5
+      ]
+    },
+    "health": 120,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "petitexs": {
+    "model": "PetiteXs",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        5,
+        9
+      ],
+      "armor": [
+        3,
+        5
+      ],
+      "handling": [
+        5,
+        8
+      ],
+      "primary": [
+        4,
+        7
+      ],
+      "secondary": [
+        3,
+        6
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "phasergti": {
+    "model": "PhaserGti",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        1,
+        4
+      ],
+      "armor": [
+        2,
+        4
+      ],
+      "handling": [
+        2,
+        3
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "secondary": [
+        1,
+        3
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "police": {
+    "model": "Police",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        2,
+        5
+      ],
+      "armor": [
+        2,
+        5
+      ],
+      "handling": [
+        3,
+        4
+      ],
+      "primary": [
+        3,
+        4
+      ],
+      "secondary": [
+        2,
+        4
+      ]
+    },
+    "health": 110,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rally7": {
+    "model": "Rally7",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        4,
+        7
+      ],
+      "armor": [
+        3,
+        5
+      ],
+      "handling": [
+        4,
+        7
+      ],
+      "primary": [
+        4,
+        6
+      ],
+      "secondary": [
+        3,
+        5
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "bigtruck": {
+    "model": "BigTruck",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        6
+      ],
+      "armor": [
+        5,
+        8
+      ],
+      "handling": [
+        3,
+        5
+      ],
+      "primary": [
+        4,
+        7
+      ],
+      "secondary": [
+        3,
+        6
+      ]
+    },
+    "health": 140,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "MineDeployer"
+    }
+  },
+  "sunstorm": {
+    "model": "Sunstorm",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        6
+      ],
+      "armor": [
+        3,
+        5
+      ],
+      "handling": [
+        2,
+        5
+      ],
+      "primary": [
+        3,
+        4
+      ],
+      "secondary": [
+        2,
+        5
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "MineDeployer"
+    }
+  },
+  "autobot": {
+    "model": "Autobot",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        8,
+        8
+      ],
+      "armor": [
+        10,
+        10
+      ],
+      "handling": [
+        6,
+        6
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        10,
+        10
+      ]
+    },
+    "health": 1000,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "MainGun"
+    }
+  },
+  "monstertruck": {
+    "model": "MonsterTruck",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        6,
+        8
+      ],
+      "armor": [
+        6,
+        9
+      ],
+      "handling": [
+        3,
+        6
+      ],
+      "primary": [
+        6,
+        10
+      ],
+      "secondary": [
+        5,
+        8
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "speedboat": {
+    "model": "SpeedBoat",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        8,
+        8
+      ],
+      "secondary": [
+        8,
+        8
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "policeboat": {
+    "model": "PoliceBoat",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        5,
+        5
+      ],
+      "secondary": [
+        5,
+        5
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "zodiac": {
+    "model": "Zodiac",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        5,
+        5
+      ],
+      "secondary": [
+        5,
+        5
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "stealth": {
+    "model": "Stealth",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        5,
+        5
+      ],
+      "secondary": [
+        5,
+        5
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "ac130": {
+    "model": "AC130",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 2000,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "spitfire": {
+    "model": "Spitfire",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "f22": {
+    "model": "F22",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        6,
+        10
+      ],
+      "secondary": [
+        6,
+        10
+      ]
+    },
+    "health": 500,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "apache": {
+    "model": "Apache",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        0
+      ],
+      "armor": [
+        0,
+        0
+      ],
+      "handling": [
+        0,
+        0
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 500,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "taxi1": {
+    "model": "Taxi",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        4,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 2000,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "taxi2": {
+    "model": "Taxi",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        1,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "taxi3": {
+    "model": "Taxi",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        1,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "taxi4": {
+    "model": "Taxi",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        1,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "tank1": {
+    "model": "Tank",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 500,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "MainGun"
+    },
+    "settings": {
+      "name": "Abraham N1",
+      "cost": 0,
+      "mass": 50000.0,
+      "friction": 0.35,
+      "restitution": 0.8,
+      "banking": 1.0,
+      "maxwheelturn": 35.0,
+      "hoveroffset": 0.55,
+      "strength": 4.0,
+      "damping": 0.05,
+      "maxspeed": 20.0,
+      "accgain": 0.02,
+      "decgain": 0.02,
+      "brakegain": 0.022,
+      "turngain": 1.5,
+      "grip": 1.25,
+      "driftgrip": 0.02,
+      "drag": 0.01
+    }
+  },
+  "tank2": {
+    "model": "Tank",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 2000,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "MainGun"
+    }
+  },
+  "tank3": {
+    "model": "Tank",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 2000,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "MainGun"
+    }
+  },
+  "tank4": {
+    "model": "Tank",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 2000,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "MainGun"
+    },
+    "settings": {
+      "name": "Abraham N1",
+      "cost": 0,
+      "mass": 50000.0,
+      "friction": 0.35,
+      "restitution": 0.8,
+      "banking": 1.0,
+      "maxwheelturn": 35.0,
+      "hoveroffset": 0.25,
+      "strength": 4.0,
+      "damping": 0.05,
+      "maxspeed": 60.0,
+      "accgain": 0.02,
+      "decgain": 0.02,
+      "brakegain": 0.022,
+      "turngain": 1.5,
+      "grip": 1.25,
+      "driftgrip": 0.02,
+      "drag": 0.01
+    }
+  },
+  "rebel1": {
+    "model": "Rebel",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rebel2": {
+    "model": "Rebel",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        8,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rebel3": {
+    "model": "Rebel",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        8,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rebel4": {
+    "model": "Rebel",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "bullet3501": {
+    "model": "Bullet350",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "None"
+    }
+  },
+  "bullet3502": {
+    "model": "Bullet350",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "None"
+    }
+  },
+  "bullet3503": {
+    "model": "Bullet350",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "bullet3504": {
+    "model": "Bullet350",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "vicev801": {
+    "model": "ViceV80",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "vicev802": {
+    "model": "ViceV80",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        6,
+        10
+      ],
+      "secondary": [
+        4,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "vicev803": {
+    "model": "ViceV80",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        4,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "vicev804": {
+    "model": "ViceV80",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        4,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "fennek1": {
+    "model": "Fennek",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": ""
+    }
+  },
+  "fennek2": {
+    "model": "Fennek",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        4,
+        10
+      ],
+      "armor": [
+        6,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        8,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "fennek3": {
+    "model": "Fennek",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "fennek4": {
+    "model": "Fennek",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        6,
+        10
+      ],
+      "armor": [
+        8,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        8,
+        10
+      ],
+      "secondary": [
+        6,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "hound1": {
+    "model": "Hound",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "hound2": {
+    "model": "Hound",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "hound3": {
+    "model": "Hound",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "RocketPod"
+    }
+  },
+  "hound4": {
+    "model": "Hound",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        4,
+        10
+      ],
+      "armor": [
+        4,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        20,
+        20
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "RocketPod"
+    }
+  },
+  "petitexs1": {
+    "model": "PetiteXs",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "MineDeployer"
+    }
+  },
+  "petitexs2": {
+    "model": "PetiteXs",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "MineDeployer"
+    }
+  },
+  "petitexs3": {
+    "model": "PetiteXs",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        3,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "MineDeployer"
+    }
+  },
+  "petitexs4": {
+    "model": "PetiteXs",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "MineDeployer"
+    }
+  },
+  "phasergti1": {
+    "model": "PhaserGti",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "phasergti2": {
+    "model": "PhaserGti",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        1,
+        0
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "phasergti3": {
+    "model": "PhaserGti",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        2,
+        2
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "phasergti4": {
+    "model": "PhaserGti",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        2
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "police1": {
+    "model": "Police",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "police2": {
+    "model": "Police",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "police3": {
+    "model": "Police",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "police4": {
+    "model": "Police",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rally71": {
+    "model": "Rally7",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        5,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rally72": {
+    "model": "Rally7",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        6,
+        10
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "rally73": {
+    "model": "Rally7",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        8,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "rally74": {
+    "model": "Rally7",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "bigtruck1": {
+    "model": "BigTruck",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        6,
+        10
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "bigtruck2": {
+    "model": "BigTruck",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        7,
+        10
+      ],
+      "armor": [
+        1,
+        4
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        6,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "bigtruck3": {
+    "model": "BigTruck",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        8,
+        10
+      ],
+      "armor": [
+        2,
+        4
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "bigtruck4": {
+    "model": "BigTruck",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        9,
+        10
+      ],
+      "armor": [
+        3,
+        4
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        4,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "sunstorm1": {
+    "model": "Sunstorm",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "sunstorm2": {
+    "model": "Sunstorm",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        4,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "sunstorm3": {
+    "model": "Sunstorm",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "sunstorm4": {
+    "model": "Sunstorm",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        4,
+        10
+      ],
+      "armor": [
+        3,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        6,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "autobot1": {
+    "model": "Autobot",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "MainGun"
+    }
+  },
+  "autobot2": {
+    "model": "Autobot",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "MainGun"
+    }
+  },
+  "autobot3": {
+    "model": "Autobot",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "MainGun"
+    }
+  },
+  "autobot4": {
+    "model": "Autobot",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "MainGun"
+    }
+  },
+  "monstertruck1": {
+    "model": "MonsterTruck",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        2,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "monstertruck2": {
+    "model": "MonsterTruck",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        4,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        20,
+        20
+      ],
+      "secondary": [
+        10,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "monstertruck3": {
+    "model": "MonsterTruck",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "monstertruck4": {
+    "model": "MonsterTruck",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "speedboat1": {
+    "model": "SpeedBoat",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "speedboat2": {
+    "model": "SpeedBoat",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "speedboat3": {
+    "model": "SpeedBoat",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "speedboat4": {
+    "model": "SpeedBoat",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 150,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "policeboat1": {
+    "model": "PoliceBoat",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        6,
+        10
+      ],
+      "armor": [
+        4,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        5,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "policeboat2": {
+    "model": "PoliceBoat",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "policeboat3": {
+    "model": "PoliceBoat",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "policeboat4": {
+    "model": "PoliceBoat",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        3,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "zodiac1": {
+    "model": "Zodiac",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "zodiac2": {
+    "model": "Zodiac",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "zodiac3": {
+    "model": "Zodiac",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "zodiac4": {
+    "model": "Zodiac",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 300,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "stealth1": {
+    "model": "Stealth",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 3000,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "RocketPod"
+    }
+  },
+  "stealth2": {
+    "model": "Stealth",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "stealth3": {
+    "model": "Stealth",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "stealth4": {
+    "model": "Stealth",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "apache1": {
+    "model": "Apache",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "apache2": {
+    "model": "Apache",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "apache3": {
+    "model": "Apache",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "apache4": {
+    "model": "Apache",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "ac1301": {
+    "model": "AC130",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        20,
+        20
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 3000,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod",
+      "primary2": "AC130AutoGun1",
+      "primary3": "AC130AutoGun2"
+    }
+  },
+  "ac1302": {
+    "model": "AC130",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "ac1303": {
+    "model": "AC130",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "ac1304": {
+    "model": "AC130",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "spitfire1": {
+    "model": "Spitfire",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "spitfire2": {
+    "model": "Spitfire",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        20,
+        20
+      ],
+      "secondary": [
+        10,
+        10
+      ]
+    },
+    "health": 500,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "spitfire3": {
+    "model": "Spitfire",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "spitfire4": {
+    "model": "Spitfire",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "f221": {
+    "model": "F22",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "f222": {
+    "model": "F22",
+    "skin": 2,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "f223": {
+    "model": "F22",
+    "skin": 3,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        5,
+        10
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "f224": {
+    "model": "F22",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        510
+      ],
+      "secondary": [
+        1,
+        10
+      ]
+    },
+    "health": 200,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "vicev80boss": {
+    "model": "ViceV80",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        4,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        10,
+        10
+      ]
+    },
+    "health": 800,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "bigtruckboss": {
+    "model": "BigTruck",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        8,
+        10
+      ],
+      "armor": [
+        20,
+        20
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 800,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "MineDeployer"
+    }
+  },
+  "fennekboss": {
+    "model": "Fennek",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        10,
+        10
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 1000,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "GrenadeLauncher"
+    }
+  },
+  "monstertruckboss": {
+    "model": "MonsterTruck",
+    "skin": 4,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        15
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        30,
+        30
+      ],
+      "secondary": [
+        10,
+        20
+      ]
+    },
+    "health": 600,
+    "weapons": {
+      "primary": "FlameThrower",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "autobotboss": {
+    "model": "Autobot",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        30
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        20,
+        20
+      ],
+      "secondary": [
+        20,
+        20
+      ]
+    },
+    "health": 1000,
+    "weapons": {
+      "primary": "Laser",
+      "secondary": "MainGun"
+    }
+  },
+  "astonmartin": {
+    "model": "AstonMartin",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        3,
+        10
+      ],
+      "armor": [
+        4,
+        10
+      ],
+      "handling": [
+        6,
+        10
+      ],
+      "primary": [
+        7,
+        12
+      ],
+      "secondary": [
+        5,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "audir8": {
+    "model": "AudiR8",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        1,
+        10
+      ],
+      "armor": [
+        2,
+        10
+      ],
+      "handling": [
+        3,
+        10
+      ],
+      "primary": [
+        2,
+        12
+      ],
+      "secondary": [
+        2,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "None"
+    }
+  },
+  "corvette": {
+    "model": "Corvette",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        3,
+        10
+      ],
+      "primary": [
+        3,
+        12
+      ],
+      "secondary": [
+        2,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "GrenadeDeployer"
+    }
+  },
+  "eclipse": {
+    "model": "Eclipse",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        2,
+        10
+      ],
+      "primary": [
+        2,
+        12
+      ],
+      "secondary": [
+        1,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "None"
+    }
+  },
+  "fordgt": {
+    "model": "FordGT",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        4,
+        10
+      ],
+      "handling": [
+        7,
+        10
+      ],
+      "primary": [
+        4,
+        12
+      ],
+      "secondary": [
+        5,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "DualMachineGun",
+      "secondary": "MineDeployer"
+    }
+  },
+  "nissan": {
+    "model": "Nissan",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        1,
+        10
+      ],
+      "handling": [
+        2,
+        10
+      ],
+      "primary": [
+        1,
+        12
+      ],
+      "secondary": [
+        2,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "MachineGun",
+      "secondary": "None"
+    }
+  },
+  "porsche": {
+    "model": "Porsche",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        2,
+        10
+      ],
+      "armor": [
+        4,
+        10
+      ],
+      "handling": [
+        8,
+        10
+      ],
+      "primary": [
+        7,
+        12
+      ],
+      "secondary": [
+        6,
+        12
+      ]
+    },
+    "health": 100,
+    "weapons": {
+      "primary": "MiniGun",
+      "secondary": "RocketPod"
+    }
+  },
+  "br5_a7": {
+    "model": "BR5_A7",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        2,
+        3
+      ],
+      "armor": [
+        2,
+        3
+      ],
+      "handling": [
+        3,
+        5
+      ],
+      "primary": [
+        2,
+        4
+      ],
+      "secondary": [
+        2,
+        3
+      ]
+    },
+    "weapons": {
+      "primary": "BR5_MachineGun",
+      "secondary": "BR5_RocketLauncher",
+      "mount_layout": {
+        "PrimaryWeapon1": "BR5_RocketLauncher",
+        "SecondaryWeapon3": "BR5_MachineGun",
+        "SecondaryWeapon4": "BR5_MachineGun"
+      }
+    }
+  },
+  "br5_adp": {
+    "model": "BR5_ADP",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        4
+      ],
+      "armor": [
+        0,
+        3
+      ],
+      "handling": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        4
+      ],
+      "secondary": [
+        0,
+        3
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_armoredtruck": {
+    "model": "BR5_ArmoredTruck",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        7
+      ],
+      "armor": [
+        0,
+        8
+      ],
+      "handling": [
+        0,
+        8
+      ],
+      "primary": [
+        0,
+        6
+      ],
+      "secondary": [
+        0,
+        5
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_RoofTurretFlak",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_RoofTurretFlak"
+      }
+    }
+  },
+  "br5_bison": {
+    "model": "BR5_Bison",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        5
+      ],
+      "armor": [
+        0,
+        9
+      ],
+      "handling": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        6
+      ],
+      "secondary": [
+        0,
+        5
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_camper": {
+    "model": "BR5_Camper",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        5
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_RoofTurretRockets",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_RoofTurretRockets"
+      }
+    }
+  },
+  "br5_chisai": {
+    "model": "BR5_Chisai",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        5
+      ],
+      "handling": [
+        0,
+        8
+      ],
+      "primary": [
+        0,
+        3
+      ],
+      "secondary": [
+        0,
+        5
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_drill": {
+    "model": "BR5_Drill",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        5
+      ],
+      "handling": [
+        0,
+        4
+      ],
+      "primary": [
+        0,
+        4
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_RearStriker",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_RearStriker"
+      }
+    }
+  },
+  "br5_eagle": {
+    "model": "BR5_Eagle",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        7
+      ],
+      "armor": [
+        0,
+        6
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_forcez": {
+    "model": "BR5_ForceZ",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        8
+      ],
+      "armor": [
+        0,
+        6
+      ],
+      "handling": [
+        0,
+        8
+      ],
+      "primary": [
+        0,
+        6
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_horse": {
+    "model": "BR5_Horse",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        1,
+        1
+      ],
+      "armor": [
+        1,
+        1
+      ],
+      "handling": [
+        1,
+        1
+      ],
+      "primary": [
+        0,
+        10
+      ],
+      "secondary": [
+        0,
+        10
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_ichiban": {
+    "model": "BR5_Ichiban",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        4
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        6
+      ],
+      "primary": [
+        0,
+        3
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_jester": {
+    "model": "BR5_Jester",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        4
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        4
+      ],
+      "primary": [
+        0,
+        10
+      ],
+      "secondary": [
+        0,
+        0
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_juggernaut": {
+    "model": "BR5_Juggernaut",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        4
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        4
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_killrod": {
+    "model": "BR5_KillRod",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        6
+      ],
+      "handling": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        6
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_BarrelLauncher",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_BarrelLauncher"
+      }
+    }
+  },
+  "br5_kodai": {
+    "model": "BR5_Kodai",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        5
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_macari": {
+    "model": "BR5_Macari",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        8
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        8
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_mantis": {
+    "model": "BR5_Mantis",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        3
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        4
+      ],
+      "primary": [
+        0,
+        3
+      ],
+      "secondary": [
+        0,
+        3
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_meister": {
+    "model": "BR5_Meister",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        5
+      ],
+      "armor": [
+        0,
+        6
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_miyamoto": {
+    "model": "BR5_Miyamoto",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        5
+      ],
+      "handling": [
+        0,
+        6
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_mule": {
+    "model": "BR5_Mule",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        8
+      ],
+      "handling": [
+        0,
+        5
+      ],
+      "primary": [
+        0,
+        7
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_panini": {
+    "model": "BR5_Panini",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        9
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        8
+      ],
+      "primary": [
+        0,
+        8
+      ],
+      "secondary": [
+        0,
+        5
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_panzertruck": {
+    "model": "BR5_PanzerTruck",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        7
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        6
+      ],
+      "primary": [
+        0,
+        10
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_AutoGuns",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_AutoGuns"
+      }
+    }
+  },
+  "br5_r18": {
+    "model": "BR5_R18",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        7
+      ],
+      "armor": [
+        0,
+        6
+      ],
+      "handling": [
+        0,
+        6
+      ],
+      "primary": [
+        0,
+        4
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_FireTrail",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_FireTrail"
+      }
+    }
+  },
+  "br5_rhino": {
+    "model": "BR5_Rhino",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        5
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_Flamer",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_Flamer"
+      }
+    }
+  },
+  "br5_schoolbus": {
+    "model": "BR5_Schoolbus",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        4
+      ],
+      "primary": [
+        0,
+        6
+      ],
+      "secondary": [
+        0,
+        5
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_RoofTurretMachineGun",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_RoofTurretMachineGun"
+      }
+    }
+  },
+  "br5_scud": {
+    "model": "BR5_Scud",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        8
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        6
+      ],
+      "secondary": [
+        0,
+        10
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_MobileRedeemer",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_MobileRedeemer"
+      }
+    }
+  },
+  "br5_spear": {
+    "model": "BR5_Spear",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        7
+      ],
+      "armor": [
+        0,
+        4
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_taurus": {
+    "model": "BR5_Taurus",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        8
+      ],
+      "armor": [
+        0,
+        7
+      ],
+      "handling": [
+        0,
+        8
+      ],
+      "primary": [
+        0,
+        8
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_DFA",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_DFA"
+      }
+    }
+  },
+  "br5_tsunami": {
+    "model": "BR5_Tsunami",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        8
+      ],
+      "armor": [
+        0,
+        6
+      ],
+      "handling": [
+        0,
+        7
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        6
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_tumbler": {
+    "model": "BR5_Tumbler",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        10
+      ],
+      "armor": [
+        0,
+        10
+      ],
+      "handling": [
+        0,
+        10
+      ],
+      "primary": [
+        0,
+        10
+      ],
+      "secondary": [
+        0,
+        10
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  },
+  "br5_undertaker": {
+    "model": "BR5_Undertaker",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        6
+      ],
+      "armor": [
+        0,
+        5
+      ],
+      "handling": [
+        0,
+        6
+      ],
+      "primary": [
+        0,
+        4
+      ],
+      "secondary": [
+        0,
+        5
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "BR5_RoofTurretStickyMines",
+      "mount_layout": {
+        "SecondaryWeapon1": "BR5_RoofTurretStickyMines"
+      }
+    }
+  },
+  "br5_viper": {
+    "model": "BR5_Viper",
+    "skin": 1,
+    "upgrades": {
+      "engine": [
+        0,
+        4
+      ],
+      "armor": [
+        0,
+        5
+      ],
+      "handling": [
+        0,
+        6
+      ],
+      "primary": [
+        0,
+        5
+      ],
+      "secondary": [
+        0,
+        4
+      ]
+    },
+    "weapons": {
+      "primary": "None",
+      "secondary": "None",
+      "mount_layout": {}
+    }
+  }
+}

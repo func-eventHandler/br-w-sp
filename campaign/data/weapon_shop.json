@@ -1,0 +1,227 @@
+{
+  "MachineGun": {
+    "slot": "primary",
+    "title": "MACHINE GUN",
+    "price": 10000
+  },
+  "DualMachineGun": {
+    "slot": "primary",
+    "title": "DUAL MACHINE GUN",
+    "price": 20000
+  },
+  "MiniGun": {
+    "slot": "primary",
+    "title": "MINI GUN",
+    "price": 35000
+  },
+  "DualMiniGun": {
+    "slot": "primary",
+    "title": "DUAL MINI GUN",
+    "price": 70000
+  },
+  "FlameThrower": {
+    "slot": "primary",
+    "title": "FLAMETHROWER",
+    "price": 80000
+  },
+  "Laser": {
+    "slot": "primary",
+    "title": "LASER",
+    "price": 100000
+  },
+  "RocketPod": {
+    "slot": "secondary",
+    "title": "ROCKET POD",
+    "price": 50000
+  },
+  "MineDeployer": {
+    "slot": "secondary",
+    "title": "MINE LAYER",
+    "price": 60000
+  },
+  "GrenadeDeployer": {
+    "slot": "secondary",
+    "title": "CALTROP",
+    "price": 70000
+  },
+  "GrenadeLauncher": {
+    "slot": "secondary",
+    "title": "GRENADE LAUNCHER",
+    "price": 85000
+  },
+  "NitroBoost": {
+    "slot": "secondary",
+    "title": "NITRO BOOST",
+    "price": 100000
+  },
+  "AirstrikeLauncher": {
+    "slot": "secondary",
+    "title": "AIRSTRIKE",
+    "price": 200000
+  },
+  "BR5_MachineGun": {
+    "slot": "primary",
+    "title": "Machinegun",
+    "price": 2500
+  },
+  "BR5_HeavyMachineGun": {
+    "slot": "primary",
+    "title": "Heavy Machinegun",
+    "price": 3500
+  },
+  "BR5_FlameThrower": {
+    "slot": "primary",
+    "title": "Flamethrower",
+    "price": 5000
+  },
+  "BR5_ShotGun": {
+    "slot": "primary",
+    "title": "Shotgun",
+    "price": 7500
+  },
+  "BR5_MiniGun": {
+    "slot": "primary",
+    "title": "Minigun",
+    "price": 10000
+  },
+  "BR5_Laser": {
+    "slot": "primary",
+    "title": "Laser",
+    "price": 12500
+  },
+  "BR5_RailGun": {
+    "slot": "primary",
+    "title": "Railgun",
+    "price": 15000
+  },
+  "BR5_EnergyGun": {
+    "slot": "primary",
+    "title": "Energygun",
+    "price": 20000
+  },
+  "BR5_RocketLauncher": {
+    "slot": "secondary",
+    "title": "Rocket Launcher",
+    "price": 7500
+  },
+  "BR5_GrenadeLauncher": {
+    "slot": "secondary",
+    "title": "Grenade Launcher",
+    "price": 8500
+  },
+  "BR5_MineLayer": {
+    "slot": "secondary",
+    "title": "Mine Layer",
+    "price": 10000
+  },
+  "BR5_MissileLauncher": {
+    "slot": "secondary",
+    "title": "Missile Launcher",
+    "price": 15000
+  },
+  "BR5_CaltropDeployer": {
+    "slot": "secondary",
+    "title": "Caltrop Deployer",
+    "price": 10000
+  },
+  "BR5_CargoRockets": {
+    "slot": "secondary",
+    "title": "Cargo Rocket Launcher",
+    "price": 12500
+  },
+  "BR5_StrikerLauncher": {
+    "slot": "secondary",
+    "title": "Striker Launcher",
+    "price": 17500
+  },
+  "BR5_MiniGunDeployer": {
+    "slot": "secondary",
+    "title": "MiniGun Turret",
+    "price": 25000
+  },
+  "BR5_FuelAirRPGs": {
+    "slot": "secondary",
+    "title": "Fuel Air Rocket Launcher",
+    "price": 30000
+  },
+  "BR5_RocketsDeployer": {
+    "slot": "secondary",
+    "title": "Rocket Turret",
+    "price": 35000
+  },
+  "BR5_HomingMissiles": {
+    "slot": "secondary",
+    "title": "Homing Missile Launcher",
+    "price": 40000
+  },
+  "BR5_LaserDeployer": {
+    "slot": "secondary",
+    "title": "Laser Turret",
+    "price": 45000
+  },
+  "BR5_RoofTurretMachineGun": {
+    "slot": "secondary",
+    "title": "Machinegun Roof Turret",
+    "price": 30000
+  },
+  "BR5_RoofTurretStickyMines": {
+    "slot": "secondary",
+    "title": "Stickymines Roof Turret",
+    "price": 50000
+  },
+  "BR5_DFA": {
+    "slot": "secondary",
+    "title": "DFA",
+    "price": 75000
+  },
+  "BR5_RoofTurretFlak": {
+    "slot": "secondary",
+    "title": "Flak Roof Turret",
+    "price": 100000
+  },
+  "BR5_RoofTurretRockets": {
+    "slot": "secondary",
+    "title": "Rockets Roof Turret",
+    "price": 125000
+  },
+  "BR5_Redeemer": {
+    "slot": "secondary",
+    "title": "Redeemer",
+    "price": 1000000
+  },
+  "BR5_FireTrail": {
+    "slot": "secondary",
+    "title": "Fire Nitro",
+    "price": 0
+  },
+  "BR5_Flamer": {
+    "slot": "secondary",
+    "title": "Backfire",
+    "price": 0
+  },
+  "BR5_BarrelLauncher": {
+    "slot": "secondary",
+    "title": "Barrel Launcher",
+    "price": 0
+  },
+  "BR5_RearStriker": {
+    "slot": "secondary",
+    "title": "Rear Striker",
+    "price": 0
+  },
+  "BR5_MainGun": {
+    "slot": "secondary",
+    "title": "Main Gun",
+    "price": 0
+  },
+  "BR5_AutoGuns": {
+    "slot": "secondary",
+    "title": "Auto Guns",
+    "price": 0
+  },
+  "BR5_MobileRedeemer": {
+    "slot": "secondary",
+    "title": "Mobile Redeemer",
+    "price": 0
+  }
+}

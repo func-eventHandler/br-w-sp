@@ -1,0 +1,414 @@
+{
+  "fleet": {
+    "Nissan": {
+      "name": "Giant",
+      "parent": "",
+      "cost": 0,
+      "tier": 0,
+      "lane": 0,
+      "branch": "Starter"
+    },
+    "Bullet350": {
+      "name": "Bullet350",
+      "parent": "Nissan",
+      "cost": 120,
+      "tier": 1,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "Eclipse": {
+      "name": "Jumper",
+      "parent": "Bullet350",
+      "cost": 260,
+      "tier": 2,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "ViceV80": {
+      "name": "ViceV80",
+      "parent": "Eclipse",
+      "cost": 440,
+      "tier": 3,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "BR5_Kodai": {
+      "name": "Kodai",
+      "parent": "ViceV80",
+      "cost": 650,
+      "tier": 4,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "Sunstorm": {
+      "name": "Sunstorm",
+      "parent": "BR5_Kodai",
+      "cost": 920,
+      "tier": 5,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "BR5_Viper": {
+      "name": "Viper",
+      "parent": "Sunstorm",
+      "cost": 1250,
+      "tier": 6,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "FordGT": {
+      "name": "GT Blaze",
+      "parent": "BR5_Viper",
+      "cost": 1700,
+      "tier": 7,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "AudiR8": {
+      "name": "DX Turbo",
+      "parent": "FordGT",
+      "cost": 2200,
+      "tier": 8,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "BR5_Macari": {
+      "name": "Macari",
+      "parent": "AudiR8",
+      "cost": 2900,
+      "tier": 9,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "BR5_Panini": {
+      "name": "Panini",
+      "parent": "BR5_Macari",
+      "cost": 3900,
+      "tier": 10,
+      "lane": 0,
+      "branch": "Sports"
+    },
+    "Rebel": {
+      "name": "Rebel",
+      "parent": "Nissan",
+      "cost": 150,
+      "tier": 1,
+      "lane": 1,
+      "branch": "Midweight"
+    },
+    "BR5_Ichiban": {
+      "name": "Ichiban",
+      "parent": "Rebel",
+      "cost": 350,
+      "tier": 2,
+      "lane": 1,
+      "branch": "Midweight"
+    },
+    "Rally7": {
+      "name": "Rally 7",
+      "parent": "BR5_Ichiban",
+      "cost": 620,
+      "tier": 3,
+      "lane": 1,
+      "branch": "Midweight"
+    },
+    "BR5_Eagle": {
+      "name": "Eagle",
+      "parent": "Rally7",
+      "cost": 1050,
+      "tier": 4,
+      "lane": 1,
+      "branch": "Midweight"
+    },
+    "Corvette": {
+      "name": "Stingray",
+      "parent": "BR5_Eagle",
+      "cost": 1750,
+      "tier": 5,
+      "lane": 1,
+      "branch": "Midweight"
+    },
+    "Hound": {
+      "name": "Hound",
+      "parent": "Nissan",
+      "cost": 190,
+      "tier": 1,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "BR5_Juggernaut": {
+      "name": "Juggernaut",
+      "parent": "Hound",
+      "cost": 400,
+      "tier": 2,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "BR5_Rhino": {
+      "name": "Rhino",
+      "parent": "BR5_Juggernaut",
+      "cost": 670,
+      "tier": 3,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "BR5_Bison": {
+      "name": "Bison",
+      "parent": "BR5_Rhino",
+      "cost": 900,
+      "tier": 4,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "MonsterTruck": {
+      "name": "Monster Truck",
+      "parent": "BR5_Bison",
+      "cost": 1220,
+      "tier": 5,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "BigTruck": {
+      "name": "BT One",
+      "parent": "MonsterTruck",
+      "cost": 1650,
+      "tier": 6,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "Fennek": {
+      "name": "Fennek",
+      "parent": "BigTruck",
+      "cost": 2100,
+      "tier": 7,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "Tank": {
+      "name": "Tank",
+      "parent": "Fennek",
+      "cost": 2800,
+      "tier": 8,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "BR5_Taurus": {
+      "name": "Taurus",
+      "parent": "Tank",
+      "cost": 3700,
+      "tier": 9,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "BR5_Scud": {
+      "name": "Scud",
+      "parent": "BR5_Taurus",
+      "cost": 4800,
+      "tier": 10,
+      "lane": 2,
+      "branch": "Armored"
+    },
+    "PetiteXs": {
+      "name": "PetiteXS",
+      "parent": "Nissan",
+      "cost": 110,
+      "tier": 1,
+      "lane": 3,
+      "branch": "Mini"
+    },
+    "BR5_Meister": {
+      "name": "Meister",
+      "parent": "PetiteXs",
+      "cost": 250,
+      "tier": 2,
+      "lane": 3,
+      "branch": "Mini"
+    },
+    "BR5_Spear": {
+      "name": "Spear",
+      "parent": "BR5_Meister",
+      "cost": 460,
+      "tier": 3,
+      "lane": 3,
+      "branch": "Mini"
+    },
+    "BR5_ForceZ": {
+      "name": "ForceZ",
+      "parent": "BR5_Spear",
+      "cost": 780,
+      "tier": 4,
+      "lane": 3,
+      "branch": "Mini"
+    },
+    "BR5_Jester": {
+      "name": "Jester",
+      "parent": "BR5_ForceZ",
+      "cost": 1300,
+      "tier": 5,
+      "lane": 3,
+      "branch": "Mini"
+    }
+  },
+  "weapons": {
+    "Machine gun": {
+      "model": "BR5_MachineGun",
+      "parent": "",
+      "cost": 0,
+      "tier": 0,
+      "lane": 0,
+      "branch": "Starter"
+    },
+    "Rusty minigun": {
+      "model": "CD_Rusty",
+      "parent": "Machine gun",
+      "cost": 140,
+      "tier": 1,
+      "lane": 0,
+      "branch": "Rotary"
+    },
+    "Minigun": {
+      "model": "MiniGun",
+      "parent": "Rusty minigun",
+      "cost": 350,
+      "tier": 2,
+      "lane": 0,
+      "branch": "Rotary"
+    },
+    "Dual minigun": {
+      "model": "DualMiniGun",
+      "parent": "Minigun",
+      "cost": 720,
+      "tier": 3,
+      "lane": 0,
+      "branch": "Rotary"
+    },
+    "Gatling gun": {
+      "model": "CD_Gatling",
+      "parent": "Dual minigun",
+      "cost": 1290,
+      "tier": 4,
+      "lane": 0,
+      "branch": "Rotary"
+    },
+    "Rocket launcher": {
+      "model": "BR5_RocketLauncher",
+      "parent": "Machine gun",
+      "cost": 260,
+      "tier": 1,
+      "lane": 1,
+      "branch": "Launchers"
+    },
+    "Missile launcher": {
+      "model": "BR5_MissileLauncher",
+      "parent": "Rocket launcher",
+      "cost": 590,
+      "tier": 2,
+      "lane": 1,
+      "branch": "Launchers"
+    },
+    "Striker launcher": {
+      "model": "BR5_StrikerLauncher",
+      "parent": "Missile launcher",
+      "cost": 1030,
+      "tier": 3,
+      "lane": 1,
+      "branch": "Launchers"
+    },
+    "Homing missile launcher": {
+      "model": "BR5_HomingMissiles",
+      "parent": "Striker launcher",
+      "cost": 1750,
+      "tier": 4,
+      "lane": 1,
+      "branch": "Launchers"
+    },
+    "Heavy machinegun": {
+      "model": "BR5_HeavyMachineGun",
+      "parent": "Machine gun",
+      "cost": 400,
+      "tier": 1,
+      "lane": 2,
+      "branch": "Precision"
+    },
+    "Marksman": {
+      "model": "CD_Marksman",
+      "parent": "Heavy machinegun",
+      "cost": 940,
+      "tier": 2,
+      "lane": 2,
+      "branch": "Precision"
+    },
+    "The Executioner": {
+      "model": "CD_Executioner",
+      "parent": "Marksman",
+      "cost": 2010,
+      "tier": 3,
+      "lane": 2,
+      "branch": "Precision"
+    },
+    "Shotgun": {
+      "model": "BR5_ShotGun",
+      "parent": "Machine gun",
+      "cost": 560,
+      "tier": 1,
+      "lane": 3,
+      "branch": "Close range"
+    },
+    "Dualbarrel": {
+      "model": "CD_Dualbarrel",
+      "parent": "Shotgun",
+      "cost": 1150,
+      "tier": 2,
+      "lane": 3,
+      "branch": "Close range"
+    },
+    "Flamethrower": {
+      "model": "FlameThrower",
+      "parent": "Dualbarrel",
+      "cost": 1860,
+      "tier": 3,
+      "lane": 3,
+      "branch": "Close range"
+    },
+    "Zapper": {
+      "model": "CD_Zapper",
+      "parent": "Flamethrower",
+      "cost": 2820,
+      "tier": 4,
+      "lane": 3,
+      "branch": "Close range"
+    },
+    "Energy gun": {
+      "model": "BR5_EnergyGun",
+      "parent": "Zapper",
+      "cost": 3990,
+      "tier": 5,
+      "lane": 3,
+      "branch": "Close range"
+    },
+    "Beam gun": {
+      "model": "CD_Beam",
+      "parent": "Machine gun",
+      "cost": 780,
+      "tier": 1,
+      "lane": 4,
+      "branch": "Energy"
+    },
+    "Laser": {
+      "model": "BR5_Laser",
+      "parent": "Beam gun",
+      "cost": 1950,
+      "tier": 2,
+      "lane": 4,
+      "branch": "Energy"
+    },
+    "Railgun": {
+      "model": "BR5_RailGun",
+      "parent": "Laser",
+      "cost": 3120,
+      "tier": 3,
+      "lane": 4,
+      "branch": "Energy"
+    }
+  }
+}

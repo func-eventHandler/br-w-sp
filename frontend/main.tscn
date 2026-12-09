@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmgygdjh0rm8j"]
+
+[ext_resource type="Script" uid="uid://ba21arx7m1k4g" path="res://frontend/main.gd" id="1"]
+
+[node name="BurninRubber4" type="Node" unique_id=755204420]
+script = ExtResource("1")

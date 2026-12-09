@@ -1,0 +1,114 @@
+{
+  "Default": {
+	"brightness": -55,
+	"contrast": 35,
+	"saturation": 30,
+	"blurx": 5,
+	"blury": 5,
+	"intensity": 25
+  },
+  "Light": {
+	"brightness": -100,
+	"contrast": -50,
+	"saturation": -70,
+	"blurx": 4,
+	"blury": 4,
+	"intensity": 10
+  },
+  "Medium": {
+	"brightness": -15,
+	"contrast": 10,
+	"saturation": -30,
+	"blurx": 5,
+	"blury": 5,
+	"intensity": 25
+  },
+  "Heavy": {
+	"brightness": -15,
+	"contrast": 20,
+	"saturation": -30,
+	"blurx": 5,
+	"blury": 5,
+	"intensity": 35
+  },
+  "WorldCityNight": {
+	"brightness": -55,
+	"contrast": 25,
+	"saturation": 25,
+	"blurx": 7,
+	"blury": 5,
+	"intensity": 55
+  },
+  "WorldSnowNight": {
+	"brightness": -85,
+	"contrast": 55,
+	"saturation": 0,
+	"blurx": 5,
+	"blury": 10,
+	"intensity": 45
+  },
+  "WorldDesertNight": {
+	"brightness": -85,
+	"contrast": 35,
+	"saturation": 0,
+	"blurx": 5,
+	"blury": 10,
+	"intensity": 45
+  },
+  "WorldJungleNight": {
+	"brightness": -35,
+	"contrast": 0,
+	"saturation": 35,
+	"blurx": 5,
+	"blury": 10,
+	"intensity": 45
+  },
+  "WorldIndustrialNight": {
+	"brightness": -25,
+	"contrast": 45,
+	"saturation": 0,
+	"blurx": 3,
+	"blury": 5,
+	"intensity": 45
+  },
+  "WorldCityDay": {
+	"brightness": -55,
+	"contrast": 25,
+	"saturation": 25,
+	"blurx": 7,
+	"blury": 5,
+	"intensity": 35
+  },
+  "WorldSnowDay": {
+	"brightness": -85,
+	"contrast": 35,
+	"saturation": 0,
+	"blurx": 5,
+	"blury": 10,
+	"intensity": 25
+  },
+  "WorldDesertDay": {
+	"brightness": -85,
+	"contrast": 35,
+	"saturation": 0,
+	"blurx": 5,
+	"blury": 10,
+	"intensity": 35
+  },
+  "WorldJungleDay": {
+	"brightness": -35,
+	"contrast": 0,
+	"saturation": 35,
+	"blurx": 5,
+	"blury": 10,
+	"intensity": 25
+  },
+  "WorldIndustrialDay": {
+	"brightness": -25,
+	"contrast": 45,
+	"saturation": 0,
+	"blurx": 3,
+	"blury": 5,
+	"intensity": 25
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "AmmoCrateExplosive_Object": {
+    "health": 20,
+    "material": "wood",
+    "impact_break": false,
+    "death_effect": "AmmoCrateExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Barrel_Object": {
+    "health": 10,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "Barrel",
+    "explosive": false,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "CrateBig_Object": {
+    "health": 15,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "CrateBig",
+    "explosive": false,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "CrateBigExplosive_Object": {
+    "health": 15,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "CrateBigExplosive",
+    "explosive": true,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "CrateSmall_Object": {
+    "health": 5,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "CrateSmall",
+    "explosive": false,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "CrateSmallExplosive_Object": {
+    "health": 5,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "CrateSmallExplosive",
+    "explosive": true,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "GasTankExplosive_Object": {
+    "health": 30,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "GasTankExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "HayStack_Object": {
+    "health": 10,
+    "material": "default",
+    "impact_break": true,
+    "death_effect": "HayStack",
+    "explosive": false,
+    "death_sound": ""
+  },
+  "LandMarkCity_Object": {
+    "health": 300,
+    "material": "concrete",
+    "impact_break": false,
+    "death_effect": "LandMarkCity",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "LandMarkSnow_Object": {
+    "health": 300,
+    "material": "concrete",
+    "impact_break": false,
+    "death_effect": "LandMarkSnow",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "LandMarkJungle_Object": {
+    "health": 300,
+    "material": "concrete",
+    "impact_break": false,
+    "death_effect": "LandMarkJungle",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "LandMarkDesert_Object": {
+    "health": 300,
+    "material": "concrete",
+    "impact_break": false,
+    "death_effect": "LandMarkDesert",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "LandMarkIndustrial_Object": {
+    "health": 300,
+    "material": "concrete",
+    "impact_break": false,
+    "death_effect": "LandMarkIndustrial",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "MountedGun_Object": {
+    "health": 40,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "MountedGun",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "OilDrumExplosive_Object": {
+    "health": 10,
+    "material": "metal",
+    "impact_break": true,
+    "death_effect": "OilDrumExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Pallet_Object": {
+    "health": 10,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "Pallet",
+    "explosive": false,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "SamSite_Object": {
+    "health": 40,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "SamSite",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "SandBag_Object": {
+    "health": 5,
+    "material": "default",
+    "impact_break": true,
+    "death_effect": "SandBag",
+    "explosive": false,
+    "death_sound": ""
+  },
+  "SeaMineExplosive_Object": {
+    "health": 10,
+    "material": "metal",
+    "impact_break": true,
+    "death_effect": "SeaMineExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "SeaOilDrumExplosive_Object": {
+    "health": 10,
+    "material": "metal",
+    "impact_break": true,
+    "death_effect": "SeaOilDrumExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "StopSign_Object": {
+    "health": 10,
+    "material": "wood",
+    "impact_break": true,
+    "death_effect": "StopSign",
+    "explosive": false,
+    "death_sound": "CrateExplode_SFX"
+  },
+  "TruckExplosive_Object": {
+    "health": 50,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "TruckExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "TruckTankerExplosive_Object": {
+    "health": 50,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "TruckTankerExplosive",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "VendingMachine_Object": {
+    "health": 20,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "VendingMachine",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Shopper": {
+    "health": 20,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Transporter": {
+    "health": 25,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Bus": {
+    "health": 40,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Truck": {
+    "health": 40,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "Yup": {
+    "health": 30,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "TaxiTraffic": {
+    "health": 25,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "PoliceTraffic": {
+    "health": 30,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "DefaultTraffic",
+    "explosive": true,
+    "death_sound": ""
+  },
+  "ArmoredTruck": {
+    "health": 90,
+    "material": "metal",
+    "impact_break": false,
+    "death_effect": "ArmoredTruckTraffic",
+    "explosive": true,
+    "death_sound": ""
+  }
+}

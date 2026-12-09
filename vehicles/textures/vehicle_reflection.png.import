@@ -1,0 +1,27 @@
+[remap]
+
+importer="cubemap_texture"
+type="CompressedCubemap"
+uid="uid://12pn2ma1fkcc"
+path="res://.godot/imported/vehicle_reflection.png-ed9f3476dfd8d3a49d6750ea4f77f507.ccube"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://vehicles/textures/vehicle_reflection.png"
+dest_files=["res://.godot/imported/vehicle_reflection.png-ed9f3476dfd8d3a49d6750ea4f77f507.ccube"]
+
+[params]
+
+compress/mode=1
+compress/high_quality=false
+compress/lossy_quality=1.0
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+slices/arrangement=3

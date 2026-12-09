@@ -1,0 +1,127 @@
+{
+  "thresholds": [
+    1,
+    6,
+    16,
+    30,
+    50
+  ],
+  "search_seconds": 22,
+  "units": {
+    "cruiser": {
+      "model": "PoliceTraffic",
+      "weapon": "MachineGun",
+      "health": 85,
+      "speed": 32
+    },
+    "blocker": {
+      "model": "PoliceTraffic",
+      "weapon": "MachineGun",
+      "health": 90,
+      "speed": 32
+    },
+    "interceptor": {
+      "model": "Bullet350",
+      "skin": "pursuit_bullet350.png",
+      "weapon": "DualMachineGun",
+      "lightbar": "traffic",
+      "health": 125,
+      "speed": 51,
+      "lightbar_position": [
+        0.0,
+        1.25,
+        0.85
+      ]
+    },
+    "swat": {
+      "model": "ArmoredTruck",
+      "weapon": "MiniGun",
+      "health": 230,
+      "speed": 32
+    },
+    "spotter": {
+      "model": "Apache",
+      "skin": "pursuit_apache.png",
+      "weapon": "",
+      "health": 100,
+      "speed": 74
+    },
+    "rhino": {
+      "model": "BR5_Rhino",
+      "skin": "pursuit_rhino.png",
+      "weapon": "GrenadeLauncher",
+      "lightbar": "traffic",
+      "health": 190,
+      "speed": 46,
+      "weapon_position": [
+        0.0,
+        2.38,
+        0.17
+      ],
+      "lightbar_position": [
+        0.0,
+        2.37,
+        -0.52
+      ]
+    },
+    "tank": {
+      "model": "Tank",
+      "weapon": "MainGun",
+      "health": 280,
+      "speed": 31
+    },
+    "taurus": {
+      "model": "BR5_Taurus",
+      "weapon": "MachineGun",
+      "health": 220,
+      "speed": 44
+    },
+    "gunship": {
+      "model": "Apache",
+      "skin": "support_apache.png",
+      "weapon": "Gunship",
+      "health": 155,
+      "speed": 76
+    },
+    "swat_blocker": {
+      "profile": "swat"
+    },
+    "visor": {
+      "model": "ViceV80",
+      "skin": "pursuit_vicev80.png",
+      "weapon": "Laser",
+      "health": 155,
+      "speed": 92,
+      "lightbar": "visor"
+    }
+  },
+  "teams": [
+    [
+      "cruiser"
+    ],
+    [
+      "cruiser",
+      "cruiser"
+    ],
+    [
+      "interceptor",
+      "swat",
+      "cruiser"
+    ],
+    [
+      "spotter",
+      "rhino",
+      "interceptor",
+      "swat",
+      "visor"
+    ],
+    [
+      "gunship",
+      "tank",
+      "taurus",
+      "rhino",
+      "interceptor",
+      "visor"
+    ]
+  ]
+}
