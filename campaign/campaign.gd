@@ -4,6 +4,9 @@ signal settings_changed
 
 const BUILD := preload("res://campaign/build_settings.tres")
 const SAVE := "user://campaign_v1.json"
+## Special missions added to the original thirteen. They pay out and keep a record, but stay out of
+## state.specials, whose count drives the statistics, a trophy and unlimited ammo.
+const EXTRA_MISSIONS := ["SpecialMissionSunshine"]
 const REGION_KEYS := {"Desert":"SpecialMissionBridge", "Snow":"SpecialMissionTunnel", "Jungle":"SpecialMissionDock"}
 const UPGRADE_PRICES := {"engine":10000, "armor":10000, "handling":10000, "primary":15000, "secondary":25000}
 const PAINT_PRICES := [5000, 10000, 15000, 25000]
@@ -77,7 +80,7 @@ func unlock_debug_campaign() -> void:
 			add_unique(state.collected,ticket)
 			add_unique(state.prestige,id)
 			add_unique(state.packages,id)
-		elif id == "BossEnd" or id.begins_with("SpecialMission"):
+		elif id == "BossEnd" or (id.begins_with("SpecialMission") and not id in EXTRA_MISSIONS):
 			add_unique(state.specials,id)
 		elif id.begins_with("TimeTrial") or id.begins_with("Demolition") or id.begins_with("Rampage"):
 			add_unique(state.activities,id)
@@ -195,7 +198,7 @@ func complete(result: Dictionary) -> void:
 			state.daily_result = result.time_ms
 		elif str(row.get("Ticket", "")).begins_with("Ticket"):
 			add_unique(state.wins, id)
-		else:
+		elif not id in EXTRA_MISSIONS:
 			add_unique(state.specials, id)
 		if result.get("prestige", false):
 			add_unique(state.prestige, id)

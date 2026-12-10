@@ -25,7 +25,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import glbio, filler
+import glbio, filler, seam_fix, bridge_fix
 
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 REGIONS = ["City", "Industrial", "Desert", "Snow", "Jungle"]
@@ -53,7 +53,10 @@ def yaw_matrix(deg):
 def placement():
     t = {}
     t["City"] = (0.0, np.zeros(3))
-    t["Industrial"] = (0.0, np.array([-2825.5, -0.8, 297.5]))
+    # The two regions share a mountain; this lines the Industrial copy up with the City's (fitted on
+    # ~300 matching vertices along the seam: the earlier (-2825.5, -0.8, 297.5) left the docks road
+    # 1.1 m out of line where the copies meet).
+    t["Industrial"] = (0.0, np.array([-2825.5 + 0.7311, -0.8 - 0.0479, 297.5 + 0.8282]))
     t["Desert"] = (0.0, np.array([1422.4 - 1116.2, 0.0, CITY_PIER_END_Z - DESERT_JOIN_LOCAL_Z]))
     yaw = CITY_TUNNEL_YAW
     rot = yaw_matrix(yaw)
@@ -156,10 +159,12 @@ def duplicates_city(C):
 def keep_triangles(region, mesh, C, top_offset=(0.0, 0.0)):
     """C: (n,3) triangle centroids in world space. Returns bool mask."""
     keep = np.ones(len(C), bool)
+    # along most of the mountain seam_fix.py cuts both regions exactly (see clip in build_region)
+    own = seam_fix.handles(C[:, 2])
     if region == "Industrial":
-        keep &= (C[:, 0] < SEAM_X + SEAM_MARGIN) | ~duplicates_city(C)
+        keep &= (C[:, 0] < SEAM_X + SEAM_MARGIN) | ~duplicates_city(C) | own
     if region == "City":
-        keep &= C[:, 0] > SEAM_X - SEAM_MARGIN
+        keep &= (C[:, 0] > SEAM_X - SEAM_MARGIN) | own
     # walls that would block the new physical connections
     if "InvisibleWall" in mesh:
         for box in OPEN_WALLS.get(region, []):
@@ -199,17 +204,23 @@ OPEN_WALLS = {
 # (lowest point under deck + 5 m) are removed. Overhead bracing stays.
 DECK_CLEAR = {
     "City": [(1403.5, 1441.5, -252.0, -176.0, "Buildings", 1.6)],
-    "Desert": [(1404.0, 1441.0, -190.0, -112.0, "Buildings", 1.6)],
+    "Desert": [(1404.0, 1441.0, -190.0, -170.0, "Buildings", 1.6)],
 }
 # (xmin, xmax, zmin, zmax, mesh-substring[, ymin, ymax]) triangles removed outright
 REMOVE = {
     # the Desert causeway's broken-arch end piece, left floating once DECK_CLEAR takes its pillars
-    "Desert": [(1390, 1470, -190, -158, "Buildings", 60, 140),
+    "Desert": [(1390, 1470, -190, -167.6, "Buildings", 60, 140),
+               (1390, 1470, -166.6, -158, "Buildings", 60, 140),
                # anything the Desert still has over the City pier (its deck starts at -176.8)
                (1380, 1520, -260, -177, "*", 50, 140)],
     "Snow": [],
     # the City pier's end-tower top, which rested on the Desert pillars removed above
-    "City": [(1395, 1450, -222, -185, "Buildings", 60, 140)],
+    "City": [(1395, 1450, -222, -185, "Buildings", 60, 140),
+             # stubs of the broken bridge's cables and hangers, hanging in the air beside the deck
+             (1395, 1450, -234, -218, "Buildings", 97, 140),
+             (1395, 1450, -219.6, -219.3, "Buildings", 52.9, 62),
+             (1395, 1450, -196.2, -195.9, "Buildings", 54.8, 62),
+             (1395, 1450, -188.5, -176, "Buildings", 56.45, 70)],
 }
 
 
@@ -240,6 +251,7 @@ def build_region(region):
         C = P[p.indices].mean(1)
         span = (P[p.indices].max(1)[:, 1] - C[:, 1], P[p.indices].min(1)[:, 1] - C[:, 1])
         p.indices = p.indices[keep_triangles(region, p.mesh, C, span)]
+        p = seam_fix.bend(ROOT, PLACE, region, seam_fix.clip(region, p))
         if len(p.indices):
             out.append(p)
     return out, sea_template
@@ -289,11 +301,10 @@ def merge_layouts():
     merged["markers"]["CityBoatFromCar_Marker"] = [boat]
     merged["markers"]["CityBoatToCar_Marker"] = [boat]
     merged["markers"]["CityCarFromBoat_Marker"] = [back]
-    # Rocks over the cracks between regions (cover_rocks.py writes them).
-    cover = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cover_rocks.json")
-    if os.path.exists(cover):
-        for key, entries in json.load(open(cover)).items():
-            merged["markers"].setdefault(key, []).extend(entries)
+    # Jungle oil rig: landing on the helipad swaps the helicopter for a boat on the open water below
+    west = quat_yaw(90.0).tolist()
+    merged["markers"]["JungleHelicopterToBoat_Marker"] = [[3110.9, 69.2, -2156.7, 0.0, 0.0, 0.0, 1.0]]
+    merged["markers"]["JungleBoatFromHelicopter_Marker"] = [[3110.0, 0.0, -2240.0] + [round(v, 6) for v in west]]
     return merged
 
 
@@ -335,7 +346,13 @@ def main():
         sea_template = sea_template or sea
         region_prims[region] = prims
         print(region, "parts", len(prims), "tris", sum(len(p.indices) for p in prims))
+    region_prims["City"] += bridge_fix.taper(region_prims["City"], region_prims["Desert"])
     extra, grid = filler.build(region_prims, sea_template, PLACE)
+    traffic = merge_traffic()
+    filler.clear_roads(extra, traffic, region_prims)
+    seam = seam_fix.open_faces(region_prims["City"] + region_prims["Industrial"] + region_prims["Snow"])
+    print("seam cliffs tris", sum(len(p.indices) for p in seam))
+    extra += seam
     for region in REGIONS:
         glbio.write(os.path.join(geo, "Roam%s.glb" % region), region_prims[region])
     glbio.write(os.path.join(geo, "RoamFiller.glb"), extra)
@@ -346,7 +363,7 @@ def main():
     if os.path.exists(os.path.join(geo, "Br1Sunshine.glb")):
         layout["tiles"].append(["Br1Sunshine", list(SUNSHINE_AT), False, SUNSHINE_YAW])
     json.dump(layout, open(os.path.join(ROOT, "worlds", "layouts", "WorldRoam.json"), "w"), separators=(",", ":"))
-    json.dump(merge_traffic(), open(os.path.join(ROOT, "campaign", "data", "WorldRoam_traffic.json"), "w"), separators=(",", ":"))
+    json.dump(traffic, open(os.path.join(ROOT, "campaign", "data", "WorldRoam_traffic.json"), "w"), separators=(",", ":"))
     json.dump(merge_detonators(), open(os.path.join(ROOT, "roam", "detonator_targets_roam.json"), "w"), separators=(",", ":"))
     regions = {"regions": {r: {"yaw": PLACE[r][0], "offset": [round(float(v), 4) for v in PLACE[r][1]]} for r in REGIONS},
                "grid": grid}

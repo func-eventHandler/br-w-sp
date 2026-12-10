@@ -11,9 +11,8 @@ func _ready() -> void:
 	var prefix := str(args[0])
 	var seconds := float(args[1]) if args.size() > 1 else 30.0
 	get_window().size = Vector2i(1280, 720)
-	var cup := preload("res://roam/casino/sunshine_cup.gd")
 	var race = load("res://race/race.tscn").instantiate()
-	race.configure_custom(cup.document(), Campaign.state.car, Campaign.loadout(Campaign.state.car))
+	race.configure("SpecialMissionSunshine", Campaign.state.car, Campaign.loadout(Campaign.state.car))
 	race.result_ready.connect(func(r): print("result ", r))
 	add_child(race)
 	if not race.loaded: await race.playable
@@ -34,7 +33,9 @@ func _ready() -> void:
 			await _shot("%s_%03d.png" % [prefix, int(t)])
 	Input.action_release("accelerate")
 	var money := int(Campaign.state.money)
-	cup.pay({"won": true, "cash": 0})
+	var specials: int = Campaign.state.specials.size()
+	Campaign.complete({"track_id": "SpecialMissionSunshine", "won": true, "cash": 0, "time_ms": 200000})
+	print("story missions unchanged ", Campaign.state.specials.size() == specials)
 	print("pay check ", int(Campaign.state.money) - money)
 	for path: String in saved:
 		if saved[path] == null:

@@ -19,9 +19,11 @@ var closed_gates := {}
 const RoamSpace := preload("res://worlds/roam_space.gd")
 const SWITCH_PLACES := ["City","Desert","Snow","Jungle","Industrial","Casino"]
 ## Casino island game markers (see roam/casino/casino.gd).
-const CASINO_GAMES := ["CasinoRoulette","CasinoBlackjack","CasinoSlots","CasinoBigSix","CasinoRaces","CasinoSunshine"]
+const CASINO_GAMES := ["CasinoRoulette","CasinoBlackjack","CasinoSlots","CasinoBigSix","CasinoRaces"]
 ## Table games with a marker per seat (Casino<Game>Seat<n>); only seat 1 goes on the map.
 const CASINO_TABLES := ["CasinoRoulette","CasinoBlackjack","CasinoBigSix","CasinoPoker"]
+## The game markers stand indoors, one per seat, so they are this much of the usual size.
+const CASINO_MARKER_SCALE := 0.4
 
 func build(world, driver, start_region: String) -> void:
 	player = driver
@@ -93,13 +95,15 @@ func build(world, driver, start_region: String) -> void:
 				if type == "travel":
 					var stretch := 1.75 if id.ends_with("Jungle") else 3.0
 					marker.scale = Vector3(stretch,1.0,stretch)
+				elif type == "casino":
+					marker.scale = Vector3.ONE * CASINO_MARKER_SCALE
 
 				object = marker
 			add_child(object)
 			object.position = pose.origin
 			places.append({"type":type,"id":id,"color":color,"node":object,"pos":pose.origin,"visible":true,
 				"permanent":permanent,"art":art,"return_at":0.0,"priority":SHOPS.has(type) or type == "event",
-				"region":_progress_region(type, pose.origin),
+				"region":"" if id in Campaign.EXTRA_MISSIONS else _progress_region(type, pose.origin),
 				"no_map":type == "casino" and "Seat" in id and not id.ends_with("Seat1")})
 			var item: Dictionary = places.back()
 			item.enter_squared = pow(trigger_distance(item), 2)
@@ -171,6 +175,8 @@ func icon(id: String) -> String:
 	return "Information"
 
 func trigger_distance(item: Dictionary) -> float:
+	if item.type == "casino":
+		return 3.0
 	if item.type == "island":
 		return 0.0
 	if item.type == "travel":
@@ -178,6 +184,8 @@ func trigger_distance(item: Dictionary) -> float:
 	return 5.5
 
 func leave_distance(item: Dictionary) -> float:
+	if item.type == "casino":
+		return 6.0
 	if item.type == "travel":
 		return 17.5 if item.id.ends_with("ToJungle") else 30.0
 	return 10.0

@@ -117,7 +117,7 @@ func build(material: Material) -> void:
 	k.paint(GOLD, -1, 0.5)
 	k.box(Vector3(-2.2, 9.0, -14.2), Vector3(-0.8, 9.4, 14.2))
 	# paddock beside the bay
-	k.paint(Color.WHITE, Kit.ASPHALT, 0.0, 14.0)
+	k.paint(Color.WHITE, Kit.PLAIN_ASPHALT, 0.0, 1.0)
 	k.box(Vector3(BAY.x - 6.0, -0.4, BAY.z - 8.0), Vector3(-OUTER - 0.8, 0.06, BAY.z + 8.0))
 	var mesh := k.commit()
 	add_mesh(mesh, material, self)

@@ -10,8 +10,6 @@ signal playable
 var loaded := false
 signal shop_requested(shop: String, vehicle: String)
 signal briefing_requested(event: String)
-## The casino's Sunshine Cup race (CasinoSunshine marker); main.gd runs it.
-signal casino_race_requested
 signal pause_requested
 signal travel_requested(pursuit_heat: int)
 const WORLD := preload("res://worlds/world.tscn")
@@ -108,9 +106,6 @@ func _ready() -> void:
 		add_child(casino)
 		casino.setup(world,island[0])
 	if seamless:
-		var patch = preload("res://roam/bridge_patch.gd").new()
-		add_child(patch)
-		patch.setup(world)
 		var rules = preload("res://roam/world_rules.gd").new()
 		rules.name = "WorldRules"
 		add_child(rules)
@@ -431,13 +426,6 @@ func entered(type: String, id: String) -> void:
 
 ## Opens one of the casino island's games (marker id such as CasinoBlackjack).
 func play_casino(id: String) -> void:
-	if id == "CasinoSunshine":
-		if pursuit and pursuit.wanted_now():
-			hud.notice("Lose the police before you race.")
-			return
-		remember()
-		casino_race_requested.emit()
-		return
 	# table markers are per seat: Casino<Game>Seat<n>
 	var seat := -1
 	if "Seat" in id:
@@ -449,7 +437,9 @@ func play_casino(id: String) -> void:
 	hold_for_shop(true)
 	car.release_mouse()
 	game.open(self, seat)
+	locations.hide()
 	await game.closed
+	locations.show()
 	hold_for_shop(false)
 
 func switch_driver(body: String, destination: String) -> void:

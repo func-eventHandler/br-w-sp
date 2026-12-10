@@ -4,7 +4,7 @@ extends Node3D
 ## palm-lined boulevard runs to a fountain roundabout and the casino, which is built to be driven
 ## through: a wide entrance, a drive-up bay at the roulette wheel and an outside ramp to the roof.
 ## Behind it stand the hotel tower (helipad on top) and the pool deck; yachts are moored at the pier.
-## Geometry is generated here, so nothing needs importing. Seamless world only.
+## Geometry is generated here, except the palms (worlds/geometry/CasinoPalms.glb). Seamless world only.
 
 const Kit := preload("res://roam/casino/mesh_kit.gd")
 const Roulette := preload("res://roam/casino/roulette.gd")
@@ -59,7 +59,6 @@ const SUNSHINE_AREA := Rect2(3240.0, 180.0, 560.0, 640.0)
 ## (it runs from the city's south avenue to the beach road facing the island). The Sunshine Cup
 ## lay-by sits beside the road on the neck.
 const SUNSHINE_LINK := "res://roam/casino/sunshine_link.json"
-const SunshineCup := preload("res://roam/casino/sunshine_cup.gd")
 const TUNNEL_WALL := Color(0.62, 0.62, 0.66)
 const TUNNEL_LIGHT := Color(1.0, 0.86, 0.55)
 
@@ -69,8 +68,9 @@ const WALL_OUT := Color(0.96, 0.93, 0.86)
 const MARBLE := Color(0.97, 0.95, 0.90)
 const GLASS := Color(0.20, 0.36, 0.48)
 const WATER := Color(0.20, 0.72, 0.95)
-const PALM_LEAF := Color(0.24, 0.52, 0.20)
-const TRUNK := Color(0.55, 0.42, 0.28)
+## Tints of Sunshine City's grass and sand on the island's unlit ground
+const LAWN := Color(1.05, 1.05, 1.05)
+const BEACH := Color(1.05, 1.05, 1.05)
 const WALL_IN := Color(0.20, 0.10, 0.26)
 const CEILING := Color(0.10, 0.07, 0.14)
 const PINK := Color(1.0, 0.25, 0.72)
@@ -102,9 +102,10 @@ func setup(world, pose: Transform3D) -> void:
 	material = ShaderMaterial.new()
 	material.shader = SHADER
 	material.set_shader_parameter("atlas", load("res://worlds/textures/WorldStreet_Texture.png"))
+	material.set_shader_parameter("sun_sand", load("res://worlds/textures/Br1SunshineSand_Texture.png"))
+	material.set_shader_parameter("sun_grass", load("res://worlds/textures/Br1SunshineSidewalk_Texture.png"))
 	material.set_shader_parameter("night", world.night)
 	var kit := Kit.new()
-	var deco := Kit.new()
 	if FileAccess.file_exists(SUNSHINE_LINK):
 		link = JSON.parse_string(FileAccess.get_file_as_string(SUNSHINE_LINK))
 	_island(kit)
@@ -121,7 +122,7 @@ func setup(world, pose: Transform3D) -> void:
 		_sunshine_road(kit)
 		_sunshine_tunnel(kit)
 		_far_seal(kit)
-	_palms(kit, deco)
+	_palms(world)
 	roulette = _game(Roulette, WHEEL, "CasinoRoulette")
 	_game(Blackjack, BLACKJACK, "CasinoBlackjack")
 	_game(MoneyWheel, BIG_SIX, "CasinoBigSix")
@@ -130,15 +131,12 @@ func setup(world, pose: Transform3D) -> void:
 	_game(Races, RACES, "CasinoRaces")
 	_seat_bays(kit)
 	_add_solid(kit.commit())
-	_add_deco(deco.commit())
 	_signs()
 	sign_show = NemesisSign.new()
 	add_child(sign_show)
 	sign_show.setup(Vector3(0.0, SIGN_TOP + 0.5, -33.0), Rect2(0.0, ROOF + 1.0, 27.0, 11.0), -40.62)
 	_dealers()
 	_floor_signs()
-	if not link.is_empty():
-		_sunshine_sign()
 	# Markers use the world's naming, so locations.gd and roam.gd treat them like any other.
 	var markers := {
 		"CasinoBoatToCar_Marker": Transform3D(Basis.IDENTITY, Vector3(16.0, 0.0, PIER_END + 4.0)),
@@ -156,7 +154,12 @@ func setup(world, pose: Transform3D) -> void:
 		"CasinoHelicopterToCar_Marker": Transform3D(Basis.IDENTITY, HELIPAD + Vector3.UP * 0.3),
 	}
 	if not link.is_empty():
-		markers["CasinoSunshine_Marker"] = Transform3D(Basis(Vector3.UP, atan2(_pad_along().x, _pad_along().z)), _pad() + Vector3(0.0, 0.1, 0.0))
+		# the Sunshine Cup, a special mission like the others; its briefing looks across the lay-by
+		# at Sunshine City
+		markers["SpecialMissionSunshine_Marker"] = Transform3D(Basis(Vector3.UP, atan2(_pad_along().x, _pad_along().z)), _pad() + Vector3(0.0, 0.1, 0.0))
+		var eye := _pad() - _pad_side() * 13.0 + _pad_along() * 9.0 + Vector3.UP * 5.0
+		# turned aside so the parked car stands beside the briefing card, not behind it
+		markers["SpecialMissionSunshine_Camera"] = Transform3D(Basis.IDENTITY, eye).looking_at(_pad() + Vector3.UP * 3.0).rotated_local(Vector3.UP, deg_to_rad(30.0))
 	# one marker per seat bay: Casino<Game>Seat<n>
 	for id: String in games:
 		var game: Node3D = games[id]
@@ -251,14 +254,6 @@ func _add_solid(mesh: ArrayMesh) -> void:
 	collider.shape = shape
 	body.add_child(collider)
 
-## Decoration without collision (palm fronds, fountain jets).
-func _add_deco(mesh: ArrayMesh) -> void:
-	var view := MeshInstance3D.new()
-	view.mesh = mesh
-	view.material_override = material
-	view.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
-	add_child(view)
-
 # ------------------------------------------------------------------ Sunshine City link
 ## Ground of the neck (sunshine_link.json grid) at a position, or -INF outside the grid.
 func _link_ground(p: Vector3) -> float:
@@ -293,9 +288,9 @@ func _sunshine_land(k) -> void:
 			if kind == ".":
 				continue
 			if kind == "g":
-				k.paint(Color(0.80, 0.95, 0.70), Kit.GRASS, 0.0, 12.0)
+				k.paint(LAWN, Kit.SUN_GRASS, 0.0, 1.0)
 			else:
-				k.paint(Color(1.0, 0.97, 0.9), Kit.SAND, 0.0, 10.0)
+				k.paint(BEACH, Kit.SUN_SAND, 0.0, 1.0)
 			var xa := x0 + i * step
 			var za := z0 + j * step
 			k.quad(Vector3(xa, h[j * nx + i], za), Vector3(xa + step, h[j * nx + i + 1], za),
@@ -402,8 +397,14 @@ func _sunshine_road(k) -> void:
 	var length := 32.0
 	var c := pad + side_dir * (far - near) * 0.5
 	var width := near + far
-	k.paint(Color(1.0, 0.9, 0.55), Kit.ASPHALT, 0.0, 10.0)
+	k.paint(Color.WHITE, Kit.PLAIN_ASPHALT, 0.0, 1.0)
+	k.strip(c, along, 0.0, 0.0)
 	_turned_box(k, c, along, length, width, pad.y - 0.8, pad.y)
+	k.strip_off()
+	# parking bays along the far rail
+	k.paint(Color(0.85, 0.85, 0.82))
+	for i in 7:
+		_turned_box(k, pad + along * (i - 3) * 5.0 + side_dir * (far - 3.2), along, 0.16, 6.0, pad.y, pad.y + 0.012)
 	k.paint(GOLD, -1, 0.3)
 	_turned_box(k, pad + side_dir * (far + 0.4), along, length + 1.6, 0.8, pad.y - 0.8, pad.y + 0.7)
 	for end: float in [1.0, -1.0]:
@@ -492,6 +493,15 @@ func _sunshine_tunnel(k) -> void:
 		for side: float in [1.0, -1.0]:
 			k.quad(ra + na * (wa + wall) * side, rb + nb * (wb + wall) * side, rb + nb * (wb + wall) * side + lift, ra + na * (wa + wall) * side + lift, na * side)
 		lit = fmod(lit + a.distance_to(b), 10.0)
+	# BR1's portal is a little taller and narrower than the tunnel: a lintel and two posts close the
+	# slots between them (the tube's first ring is cut up to 0.45 m askew, so they overlap it)
+	var start := _vec(points[0])
+	var front := start.z - 0.5
+	k.paint(TUNNEL_WALL, Kit.CONCRETE, 0.0, 4.0)
+	k.box(Vector3(start.x - 8.6, start.y + up.y - 0.02, front), Vector3(start.x + 8.6, start.y + up.y + 2.0, front + 1.3), true)
+	for side: float in [-1.0, 1.0]:
+		k.box(Vector3(start.x + minf(side * 7.55, side * 8.6), start.y - 0.3, front + 0.1),
+			Vector3(start.x + maxf(side * 7.55, side * 8.6), start.y + up.y, front + 1.2))
 	# portal in the trench: head wall over the mouth and two piers
 	var last := points.size() - 1
 	var mouth := _vec(points[last])
@@ -527,26 +537,6 @@ func _far_seal(k) -> void:
 		z += 1.0
 		stripe += 1
 
-## Sign over the lay-by, facing the road.
-func _sunshine_sign() -> void:
-	var board := Label3D.new()
-	var prize := str(SunshineCup.PRIZE)
-	for i in range(prize.length() - 3, 0, -3):
-		prize = prize.insert(i, ",")
-	board.text = "SUNSHINE CUP
-WIN $" + prize
-	board.font = preload("res://frontend/fonts/Bebas.ttf")
-	board.font_size = 120
-	board.pixel_size = 0.03
-	board.modulate = Color(1.0, 0.82, 0.35)
-	board.shaded = false
-	board.outline_size = 0
-	board.double_sided = true
-	add_child(board)
-	var s := _pad_side()
-	board.position = _pad() + s * 9.5 + Vector3(0.0, 6.5, 0.0)
-	board.rotation.y = atan2(-s.x, -s.z)
-
 # ------------------------------------------------------------------ island
 ## Shore radius at an angle: 2.5 times the first island, gently lobed.
 func _shore(angle: float) -> float:
@@ -577,8 +567,8 @@ func _island_ground(p: Vector3) -> float:
 ## Rings: (offset from the shore line, height, atlas cell of the band inside it). The beach is wide
 ## and dry; the sea floor then drops fast so boats reach the pier head.
 func _bands() -> Array:
-	return [[-1.0, DECK, Kit.GRASS], [0.0, DECK, Kit.GRASS], [24.0, 1.1, Kit.SAND],
-		[40.0, 0.15, Kit.SAND], [55.0, -2.5, Kit.SAND], [80.0, -7.0, Kit.SAND], [140.0, -9.0, Kit.SAND]]
+	return [[-1.0, DECK, Kit.SUN_GRASS], [0.0, DECK, Kit.SUN_GRASS], [24.0, 1.1, Kit.SUN_SAND],
+		[40.0, 0.15, Kit.SUN_SAND], [55.0, -2.5, Kit.SUN_SAND], [80.0, -7.0, Kit.SUN_SAND], [140.0, -9.0, Kit.SUN_SAND]]
 
 func _island(k) -> void:
 	var segments := 160
@@ -587,12 +577,12 @@ func _island(k) -> void:
 		var a := TAU * i / segments
 		var b := TAU * (i + 1) / segments
 		# plateau fan
-		k.paint(Color(0.80, 0.95, 0.70), Kit.GRASS, 0.0, 12.0)
+		k.paint(LAWN, Kit.SUN_GRASS, 0.0, 1.0)
 		k.tri(Vector3(0, DECK, 0), Kit.polar(a, _shore(a), DECK), Kit.polar(b, _shore(b), DECK))
 		for j in range(1, bands.size() - 1):
 			var inner: Array = bands[j]
 			var outer: Array = bands[j + 1]
-			k.paint(Color(1.0, 0.97, 0.9), int(outer[2]), 0.0, 10.0)
+			k.paint(BEACH, int(outer[2]), 0.0, 1.0)
 			k.quad(Kit.polar(a, _shore(a) + inner[0], inner[1]), Kit.polar(a, _shore(a) + outer[0], outer[1]),
 				Kit.polar(b, _shore(b) + outer[0], outer[1]), Kit.polar(b, _shore(b) + inner[0], inner[1]))
 
@@ -621,15 +611,34 @@ func _plaza(k) -> void:
 	k.paint(Color.WHITE, Kit.ASPHALT, 0.0, 14.0, Vector2(-7, 0))
 	k.box(Vector3(-8, DECK - 0.4, -200), Vector3(8, DECK + 0.08, -142))
 	k.box(Vector3(-8, DECK, -84), Vector3(8, DECK + 0.08, -41))
-	k.ring(14.0, DECK + 0.08, 30.0, DECK + 0.08, 48, 0.0, TAU, ROUNDABOUT)
+	_roundabout(k)
 	k.paint(GOLD, -1, 0.35)
 	k.ring(30.0, DECK + 0.09, 30.6, DECK + 0.09, 48, 0.0, TAU, ROUNDABOUT)
 	for x in [-8.6, 8.0]:
 		k.box(Vector3(x, DECK, -200), Vector3(x + 0.6, DECK + 0.25, -150))
-	k.paint(Color(0.18, 0.40, 0.16), Kit.GRASS, 0.0, 3.0)
+	k.paint(Color(0.45, 0.50, 0.45), Kit.SUN_GRASS, 0.0, 1.0)
 	for x in [-11.5, 10.0]:
 		k.box(Vector3(x, DECK, -198), Vector3(x + 1.5, DECK + 1.3, -152))
 	_fountain(k)
+
+## The carriageway round the fountain: asphalt that follows the curve, two lanes, edge lines.
+func _roundabout(k) -> void:
+	var segments := 64
+	var y := DECK + 0.08
+	for i in segments:
+		var p := TAU * i / segments
+		var q := TAU * (i + 1) / segments
+		var middle := (p + q) * 0.5
+		var along := Kit.polar(middle + PI * 0.5, 1.0, 0.0)
+		k.paint(Color.WHITE, Kit.PLAIN_ASPHALT, 0.0, 1.0)
+		k.strip(ROUNDABOUT + Kit.polar(middle, 22.0, 0.0), along, 22.0 * middle, 0.0)
+		k.ring(14.0, y, 30.0, y, 1, p, q, ROUNDABOUT)
+		k.strip_off()
+		k.paint(Color(0.85, 0.85, 0.82))
+		k.ring(14.6, y + 0.01, 14.8, y + 0.01, 1, p, q, ROUNDABOUT)
+		k.ring(29.2, y + 0.01, 29.4, y + 0.01, 1, p, q, ROUNDABOUT)
+		if i % 3 == 0:
+			k.ring(21.9, y + 0.01, 22.1, y + 0.01, 1, p, q, ROUNDABOUT)
 
 func _fountain(k) -> void:
 	var c := ROUNDABOUT
@@ -652,8 +661,10 @@ func _fountain(k) -> void:
 ## Asphalt drive from the plaza's east edge to the race track paddock.
 func _race_path(k) -> void:
 	var bay: Vector3 = RACES + Races.BAY
-	k.paint(Color.WHITE, Kit.ASPHALT, 0.0, 14.0)
+	k.paint(Color.WHITE, Kit.ASPHALT, 0.0, 12.0)
+	k.strip(Vector3(64.0, DECK, bay.z), Vector3.RIGHT, 0.0, 6.0)
 	k.box(Vector3(64.0, DECK - 0.4, bay.z - 6.0), Vector3(bay.x - 6.0, DECK + 0.06, bay.z + 6.0))
+	k.strip_off()
 	k.paint(GOLD, -1, 0.35)
 	for z in [bay.z - 6.6, bay.z + 6.0]:
 		k.box(Vector3(64.0, DECK, z), Vector3(bay.x - 6.0, DECK + 0.25, z + 0.6))
@@ -797,8 +808,7 @@ func _lamps(k) -> void:
 		k.box(at + Vector3(-0.35, 5.5, -0.35), at + Vector3(0.35, 6.3, 0.35))
 
 ## Palms: boulevard and roundabout rows, a fringe along the beach and groves on the lawns.
-## Trunks collide (kit); fronds go in the decoration mesh.
-func _palms(k, deco) -> void:
+func _palms(world) -> void:
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 2026
 	var spots: Array[Vector3] = []
@@ -841,9 +851,72 @@ func _palms(k, deco) -> void:
 		if not crowded:
 			spots.append(p)
 			neck += 1
+	_plant(world, spots, rng)
+
+## Palms from the Jungle and City maps (worlds/geometry/CasinoPalms.glb, made by
+## tools/roam_merge/casino_palms.py), drawn with the world's own foliage textures.
+func _plant(world, spots: Array[Vector3], rng: RandomNumberGenerator) -> void:
+	var models: Node = load("res://worlds/geometry/CasinoPalms.glb").instantiate()
+	var kinds: Array[Mesh] = []
+	for node in models.find_children("*", "MeshInstance3D", true, false):
+		kinds.append(node.mesh)
+	models.free()
+	var fronds := _frond_material(world)
+	var planted: Array = []
+	planted.resize(kinds.size())
 	for p in spots:
-		p.y = _ground(p) - 0.3
-		_palm(k, deco, p, rng)
+		var kind := rng.randi() % kinds.size()
+		var basis_ := Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3.ONE * rng.randf_range(0.85, 1.15))
+		if planted[kind] == null:
+			planted[kind] = []
+		planted[kind].append(Transform3D(basis_, Vector3(p.x, _ground(p) - 0.3, p.z)))
+	var trunks := PackedVector3Array()
+	for kind in kinds.size():
+		if planted[kind] == null:
+			continue
+		var mesh: Mesh = kinds[kind].duplicate()
+		for i in mesh.get_surface_count():
+			# the trunk is opaque and solid; cars drive through the fronds
+			var trunk := not str(kinds[kind].surface_get_material(i).resource_name).ends_with("alpha")
+			mesh.surface_set_material(i, world._material("WorldTransparent_Texture~none~solid", false) if trunk else fronds)
+			if trunk:
+				var arrays := mesh.surface_get_arrays(i)
+				var corners: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+				for pose: Transform3D in planted[kind]:
+					for index: int in arrays[Mesh.ARRAY_INDEX]:
+						trunks.append(pose * corners[index])
+		var many := MultiMesh.new()
+		many.transform_format = MultiMesh.TRANSFORM_3D
+		many.mesh = mesh
+		many.instance_count = planted[kind].size()
+		for i in many.instance_count:
+			many.set_instance_transform(i, planted[kind][i])
+		var view := MultiMeshInstance3D.new()
+		view.multimesh = many
+		view.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(view)
+	var shape := ConcavePolygonShape3D.new()
+	shape.backface_collision = true
+	shape.set_faces(trunks)
+	var collider := CollisionShape3D.new()
+	collider.shape = shape
+	var body := StaticBody3D.new()
+	body.set_collision_layer_value(18, true)
+	body.add_child(collider)
+	add_child(body)
+
+## The fronds cut out instead of blended: one draw holds many trees, which blending would sort
+## wrongly. Kept among the world's materials so night falls on it with everything else.
+func _frond_material(world) -> ShaderMaterial:
+	var key := "WorldTransparent_Texture~none~casino"
+	if not world._materials.has(key):
+		var leaf := ShaderMaterial.new()
+		leaf.shader = world.SURFACE
+		leaf.set_shader_parameter("diffuse", load("res://worlds/textures/WorldTransparent_Texture.png"))
+		leaf.set_shader_parameter("cutout", true)
+		leaf.set_shader_parameter("night", float(world.night))
+		world._materials[key] = leaf
+	return world._materials[key]
 
 ## Roads, buildings, the pool deck and the pier stay free of trees.
 func _keep_clear(p: Vector3) -> bool:
@@ -877,34 +950,6 @@ func _near_road(p: Vector3, margin: float) -> bool:
 		if q.distance_to(a + (b - a) * t) < margin:
 			return true
 	return false
-
-func _palm(k, deco, base: Vector3, rng: RandomNumberGenerator) -> void:
-	var height := rng.randf_range(9.0, 14.0)
-	var lean := Vector3(rng.randf_range(-1.0, 1.0), 0.0, rng.randf_range(-1.0, 1.0)).normalized() * rng.randf_range(0.5, 2.5)
-	var steps := 5
-	var previous := base
-	k.paint(TRUNK)
-	for i in steps:
-		var t := float(i + 1) / steps
-		var point := base + Vector3.UP * height * t + lean * t * t
-		k.tube(previous, point, lerpf(0.42, 0.26, float(i) / steps), lerpf(0.42, 0.26, t), 6)
-		previous = point
-	var crown := previous
-	var fronds := 9
-	var turn := rng.randf() * TAU
-	for i in fronds:
-		var a := turn + TAU * i / fronds
-		var d := Vector3(cos(a), 0.0, sin(a))
-		var side := d.cross(Vector3.UP) * 0.9
-		var length := rng.randf_range(5.0, 6.5)
-		var mid := crown + d * length * 0.5 + Vector3.UP * 0.7
-		var tip := crown + d * length - Vector3.UP * rng.randf_range(1.6, 2.6)
-		deco.paint(PALM_LEAF.darkened(rng.randf_range(0.0, 0.25)))
-		deco.quad(crown, mid + side, mid + side * 0.2 + Vector3.UP * 0.25, mid - side * 0.2 + Vector3.UP * 0.25, Vector3.UP)
-		deco.tri(crown, mid - side * 0.2 + Vector3.UP * 0.25, mid - side, Vector3.UP)
-		deco.quad(mid + side, tip, mid - side, mid, Vector3.UP)
-	deco.paint(Color(0.35, 0.25, 0.12))
-	deco.box(crown - Vector3(0.6, 0.6, 0.6), crown + Vector3(0.6, 0.3, 0.6))
 
 # ------------------------------------------------------------------ casino
 func _building(k) -> void:

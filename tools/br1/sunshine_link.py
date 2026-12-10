@@ -16,6 +16,8 @@ the bay inside the tube loop stay open sea.
 """
 import json, os, sys
 import numpy as np
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "roam_merge"))
@@ -66,6 +68,8 @@ PAD_ALONG = (0.0, -1.0)
 FAR_SEAL = (748.5, 272.4, 288.2, 12.9, 18.8)
 # The opened bore: its lining and floor past this line belong to the race only
 BORE = (603.0, 619.5, 72.0)
+# between the two bores: the opened one reaches x 621.6, the race bore\'s wall stands at 623.5
+DIVIDER = 622.5
 
 
 def to_local(p):
@@ -142,6 +146,20 @@ def road_path():
     return fillet(ROAD, ROAD_RADII, 3.0)
 
 
+def corners_z(corners):
+    """Furthest casino-frame z of each triangle."""
+    return to_local(corners)[:, :, 2].max(1)
+
+
+def pieces(corners):
+    """Connected piece of the model each triangle belongs to."""
+    _, v = np.unique(corners.reshape(-1, 3).round(2), axis=0, return_inverse=True)
+    v = v.reshape(-1, 3)
+    links = coo_matrix((np.ones(2 * len(v)), (np.r_[v[:, 0], v[:, 1]], np.r_[v[:, 1], v[:, 2]])),
+                       shape=(v.max() + 1,) * 2)
+    return connected_components(links, directed=False)[1][v[:, 0]]
+
+
 # ------------------------------------------------------------------ which triangles the roam drops
 def triangles_for_race(model, corners, route, stub):
     """corners: (n, 3, 3) port positions of one model's triangles; route and stub: (m, 2) casino-frame
@@ -151,14 +169,19 @@ def triangles_for_race(model, corners, route, stub):
     race = np.zeros(len(c), bool)
     x0, x1, z0 = BORE
     if model == "trk_tunnelexit1":
-        # the bore's lining past the portal (the race bore's side of the divider stays)
-        race |= (c[:, 0] > x0) & (c[:, 0] < x1) & (c[:, 2] > z0)
-    if model in ("trk_streettunnel4", "trk_tunnel1wall1"):
-        # the bore's floor past the lining and its tube out over the bay, told apart from the race
-        # tube (same model) by which line each triangle lies nearer
+        # the bore's lining past the portal, up to the race bore's own wall
+        race |= (c[:, 0] > x0) & (c[:, 0] < DIVIDER) & (c[:, 2] > z0 + 0.4)
+    if model == "trk_streettunnel4":
+        # the bore's floor past the one row of street that reaches under the new tunnel's floor
+        race |= (corners_z(corners) > z0 + 3.5) & (c[:, 2] < 150)
+    if model == "trk_tunnel1wall1":
+        # the bore's tube out over the bay. The race tube is in the same model but joined to it
+        # nowhere, so each connected piece goes whole to the line most of it lies nearer
         dr, _ = seg_distance(c[:, [0, 2]], route)
         ds, _ = seg_distance(c[:, [0, 2]], stub)
-        race |= (ds < dr) & (c[:, 2] > z0) & (c[:, 2] < 150)
+        near = (ds < dr) & (c[:, 2] > z0) & (c[:, 2] < 150)
+        piece = pieces(corners)
+        race |= (np.bincount(piece, near) / np.bincount(piece))[piece] > 0.5
     if model.startswith(("trk_mountain", "trk_dunes", "trk_sidewalk", "wld_")):
         # ground and props the new tunnel passes through
         path = tunnel_path()

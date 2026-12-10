@@ -259,6 +259,68 @@ def mesh_terrain(H, unknown, value, x0, z0, snowy, base, cover, top, tube):
     return prims
 
 
+# ---------------------------------------------------------------- roads through the terrain
+ROAD_HALF = 9.0       # metres each side of a lane kept clear of terrain
+ROAD_LOW = 0.15       # terrain this little above the lane may stay
+
+
+def clear_roads(prims, lanes, region_prims):
+    """Cuts the generated terrain out of road tunnels. Where the terrain passes from covering a
+    tunnel's roof to running under its floor it drops straight through the bore; the part of those
+    triangles between floor and roof is removed."""
+    import road_scan
+    from seam_fix import BelowSurface, _split
+    L = road_scan.lane_points(lanes)
+    T = np.concatenate([p.attrs["POSITION"][p.indices] for r in ("Snow", "City") for p in region_prims[r]
+                        if not any(k in p.mesh for k in SKIP)])
+    cut = 0
+    for prim in prims:
+        if "RoamTerrain" not in prim.mesh or not len(prim.indices):
+            continue
+        P = prim.attrs["POSITION"]
+        Q = P[prim.indices]
+        lo, hi = Q.reshape(-1, 3).min(0) - ROAD_HALF, Q.reshape(-1, 3).max(0) + ROAD_HALF
+        near = L[((L > lo) & (L < hi)).all(1)]
+        if not len(near):
+            continue
+        span = {}
+        roofs = None
+        for p in near:
+            for i in road_scan.crosses(Q, p, ROAD_HALF, ROAD_LOW, 4.5):
+                if roofs is None:
+                    m = (T.min(1) < hi + 10).all(1) & (T.max(1) > lo - 10).all(1)
+                    roofs = BelowSurface(T[m])
+                over = [h for h in roofs.heights(p[0], p[2]) if h > p[1] + 3.5]
+                # in the open, or under a roof too high to be a tunnel's, only car height is cleared
+                roof = min(over) if over and min(over) < p[1] + 20 else p[1] + 7.0
+                a, b = span.get(i, (np.inf, -np.inf))
+                span[i] = (min(a, p[1] + ROAD_LOW), max(b, roof + 1.0))
+        if not span:
+            continue
+        cut += len(span)
+        attrs = {k: list(v) for k, v in prim.attrs.items()}
+        new = []
+        for i, (floor, roof) in span.items():
+            tri = prim.indices[i]
+            poly = [(P[k].copy(), {int(k): 1.0}) for k in tri]
+            low, rest = _split(poly, 1, floor)
+            _, high = _split(rest, 1, roof) if len(rest) >= 3 else (None, [])
+            for piece in (low, high):
+                if len(piece) < 3:
+                    continue
+                ids = []
+                for pos, w in piece:
+                    for k in attrs:
+                        attrs[k].append(pos if k == "POSITION" else sum(prim.attrs[k][j] * t for j, t in w.items()))
+                    ids.append(len(attrs["POSITION"]) - 1)
+                new += [[ids[0], ids[j], ids[j + 1]] for j in range(1, len(ids) - 1)]
+        keep = np.ones(len(prim.indices), bool)
+        keep[list(span)] = False
+        prim.attrs = {k: np.array(v, np.float64) for k, v in attrs.items()}
+        prim.indices = np.concatenate([prim.indices[keep], np.array(new, np.int64).reshape(-1, 3)])
+    print("terrain triangles cut out of roads", cut)
+
+
 # ---------------------------------------------------------------- region lookup
 def raster_owner(region_prims, lo, hi, cell):
     w = int(np.ceil((hi[0] - lo[0]) / cell)) + 1

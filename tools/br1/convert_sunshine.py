@@ -18,10 +18,11 @@ Writes, from the project folder:
 BR1 is Z-up in metres; the port is Y-up with -Z forward, so (x, y, z) becomes (x, z, -y). The track
 keeps BR1's water at y = -5; worlds place it 5 m up so that water meets their sea.
 
-The open world (Br1Sunshine.glb) drops the race's barriers (rails, chevrons, arrows, hoardings,
-cones) and opens BR1's blocked second bore on the south avenue; sunshine_link.py describes the new
+The open world (Br1Sunshine.glb) keeps the track barriers, drops the race's direction arrows and
+chevron boards and opens BR1's blocked second bore on the south avenue; sunshine_link.py describes the new
 tunnel, the land joining the casino island and the road, and writes roam/casino/sunshine_link.json.
 Everything the open world drops moves to Br1SunshineRace.glb, so the race looks as it did in BR1.
+resplit_sunshine.py changes that split without needing the export.
 """
 import json, os, shutil, sys
 import numpy as np
@@ -62,13 +63,12 @@ MATERIALS = {
 }
 # textures with an alpha channel that BR1 draws cut out
 CUTOUT = {"Trees_Texture", "Arrow0_Texture", "Sailvessel_Texture"}
-# race-only parts: the roam world has its own sea, no invisible walls and no track barriers
-RACE_ONLY = {"trk_water", "trk_invisiblewall", "wld_sailvessels", "wld_pion",
-             "wld_rail1", "wld_rail2", "wld_rail3", "wld_rail4", "wld_rail5", "wld_rail6",
+# race-only parts: the roam world has its own sea and no invisible walls. The track barriers (rails,
+# poles, boards, cones) stand in both; only what points the way round the lap is left out of the
+# open world: the floating arrows and the yellow chevron boards.
+RACE_ONLY = {"trk_water", "trk_invisiblewall", "wld_sailvessels",
              "trk_signslongyellow1forward", "trk_signslongyellow2forward", "trk_signscurveforward",
-             "trk_arrow1forward", "trk_arrow2forward", "trk_arrow3forward",
-             "trk_billboard1", "trk_billboard2", "trk_billboard3",
-             "wld_poles1", "wld_poles2", "wld_poles3", "wld_poles4"}
+             "trk_arrow1forward", "trk_arrow2forward", "trk_arrow3forward"}
 # never converted: BR1's sky dome, far water and the mirror-image reflections under the boats
 SKIP = {"trk_sky", "trk_waterbackground", "wld_sailvesselsreflection", "wld_cruiseshipreflection",
         "Particle View 01"}

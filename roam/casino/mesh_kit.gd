@@ -10,6 +10,11 @@ const SAND := 6
 const DIRT := 11
 const ROCK := 14
 const ASPHALT := 15
+## Sunshine City's ground, from its own textures (casino.gdshader). Paint with tile = 1 m per unit.
+const SUN_SAND := 16
+const SUN_GRASS := 17
+## The road's asphalt without its lane markings, also in metres. Grain runs along V (see strip).
+const PLAIN_ASPHALT := 18
 
 var st := SurfaceTool.new()
 var cell := -1.0

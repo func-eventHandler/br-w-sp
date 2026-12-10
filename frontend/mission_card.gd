@@ -16,6 +16,8 @@ static func draw_on(ui, kind: String, mission_id: String) -> void:
 	var reward := "SpecialMissionAlreadyUnlocked"
 	if mission_id == "SpecialMissionTank":
 		reward = mission_id
+	elif mission_id in Campaign.EXTRA_MISSIONS:
+		reward = "SpecialMissionNoUnlock"
 	elif not mission_id in Campaign.state.specials:
 		if mission_id in ["SpecialMissionBridge","SpecialMissionDock","SpecialMissionTunnel"]:
 			reward = "SpecialMissionUnlockArea"
