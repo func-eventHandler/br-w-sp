@@ -28,6 +28,7 @@ const CLOSED_PROPS := {
 	"StorageCrate_Object":true, "VendingMachine_Object":true,
 }
 const SKY_SURFACE := preload("res://worlds/sky_surface.gdshader")
+const ROAM_TERRAIN := preload("res://worlds/roam_terrain.gdshader")
 ## The skyline follows the driving camera. Overhead optics render only the map below it.
 const SKY_RENDER_LAYER := 20
 const GEOMETRY := "res://worlds/geometry/%s.glb"
@@ -51,6 +52,11 @@ var _libraries := {}
 var _shapes := {}
 var _prop_data := {}
 var _prop_contact := PhysicsMaterial.new()
+## Merged free-roam world (WorldRoam): the region whose sky, fog and ambience are active.
+var region := ""
+var _settings := {}
+var _ambient: AudioStreamPlayer
+var _fade: Tween
 
 func _init() -> void:
 	_prop_contact.friction = 0.5
@@ -79,6 +85,8 @@ func build(id: String, custom_layout: Dictionary = {}, custom_settings: Dictiona
 	var definitions := _json("res://worlds/environment.json")
 	var settings: Dictionary = definitions.get(id, definitions.get(id + "Day", {}))
 	settings = settings.merged(custom_settings,true)
+	_settings = settings
+	region = ""
 	layout_id = id if not custom_layout.is_empty() else str(settings.get("reference", ""))
 	if layout_id.is_empty():
 		layout_id = id
@@ -150,15 +158,18 @@ func build(id: String, custom_layout: Dictionary = {}, custom_settings: Dictiona
 	add_child(bloom)
 	bloom.configure(str(custom_settings.get("bloom",id)))
 	if layout_id.begins_with("World") and play_ambience:
-		var ambient := AudioStreamPlayer.new()
-		ambient.stream = load("res://worlds/ambience/%s.ogg" % layout_id.trim_prefix("World"))
-		ambient.volume_db = -13
-		add_child(ambient)
-		ambient.finished.connect(ambient.play)
-		if is_inside_tree():
-			ambient.play()
-		else:
-			ambient.autoplay = true
+		_ambient = AudioStreamPlayer.new()
+		_ambient.volume_db = -13
+		add_child(_ambient)
+		_ambient.finished.connect(_ambient.play)
+		if layout_id != "WorldRoam":
+			_ambient.stream = _ambience(layout_id.trim_prefix("World"))
+			if is_inside_tree():
+				_ambient.play()
+			else:
+				_ambient.autoplay = true
+	if layout_id == "WorldRoam":
+		set_region(str(settings.get("start_region", "City")), true)
 
 static func warped_point(tile: Array,warp,point: Vector3) -> Vector3:
 	var t:=Transform3D.IDENTITY
@@ -329,6 +340,13 @@ func _material(id: String, sky: bool, exterior := false) -> Material:
 	if parts.size() != 3:
 		push_warning("Unknown world material binding %s" % id)
 		return null
+	if parts[0] == "RoamTerrain":
+		var ground := ShaderMaterial.new()
+		ground.shader = ROAM_TERRAIN
+		ground.set_shader_parameter("atlas", _texture("WorldStreet_Texture"))
+		ground.set_shader_parameter("night", night)
+		_materials[cache_key] = ground
+		return ground
 	var diffuse := _texture(parts[0])
 	var material: Material
 	if sky:
@@ -361,7 +379,7 @@ func _material(id: String, sky: bool, exterior := false) -> Material:
 		surface.set_shader_parameter("high_effects",Campaign.state.settings.get("effects","medium") == "high")
 		if parts[0] == "WorldMisc_Texture":
 			surface.set_shader_parameter("night_emission", _texture("WorldMiscAdditive_Texture"))
-		elif layout_id == "WorldCity" and parts[0] == "WorldBuildings_Texture":
+		elif parts[0] == "WorldBuildings_Texture" and (layout_id == "WorldCity" or parts[1].begins_with("WorldCity")):
 			surface.set_shader_parameter("night_emission", _texture("WorldBuildingsAdditive_Texture"))
 		if parts[0] == "Arrows_Texture":
 			surface.set_shader_parameter("stepped_arrows", true)
@@ -438,7 +456,7 @@ func set_online_night(value: bool) -> void:
 		if diffuse in ["WorldWavesDay_Texture","WorldSeaDay_Texture"]: mat.set_shader_parameter("diffuse",_texture(diffuse))
 		if night and mat.shader in [SURFACE, EXTERIOR]:
 			if diffuse=="WorldMisc_Texture": mat.set_shader_parameter("night_emission",_texture("WorldMiscAdditive_Texture"))
-			elif diffuse=="WorldBuildings_Texture" and layout_id=="WorldCity": mat.set_shader_parameter("night_emission",_texture("WorldBuildingsAdditive_Texture"))
+			elif diffuse=="WorldBuildings_Texture" and (layout_id=="WorldCity" or key.get_slice("~",1).begins_with("WorldCity")): mat.set_shader_parameter("night_emission",_texture("WorldBuildingsAdditive_Texture"))
 	for node in [environment_root,sunlight,_sky]:
 		if is_instance_valid(node):
 			remove_child(node)
@@ -491,9 +509,20 @@ func _environment(settings: Dictionary) -> void:
 	sun.rotation_degrees = Vector3(-49, -28, 0)
 	sun.light_energy = 0.85 if not night else 0.3
 	add_child(sun)
-	var sky_name := str(settings.get("sky", ""))
+	if layout_id != "WorldRoam":
+		_build_sky(str(settings.get("sky", "")), layout_id)
+	elif not region.is_empty():
+		# set_online_night rebuilds the environment; keep the active region's sky.
+		var current := region
+		region = ""
+		set_region(current, true)
+
+func _build_sky(sky_name: String, world_id: String) -> void:
+	if is_instance_valid(_sky):
+		_sky.queue_free()
+		_sky = null
 	if sky_name.is_empty():
-		sky_name = layout_id.replace("World", "Skybox")
+		sky_name = world_id.replace("World", "Skybox")
 		if sky_name == "SkyboxIndustrial" and not night:
 			sky_name = "SkyboxCity"
 	_sky = _instance("Skyboxes%s_%s" % ["Night" if night else "Day", sky_name])
@@ -501,12 +530,57 @@ func _environment(settings: Dictionary) -> void:
 		_sky.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 		_prepare(_sky,false,true)
 		preload("res://worlds/cloud_drift.gd").new().configure(_sky,self,_mesh_nodes(_sky))
-		if layout_id == "WorldIndustrial" and not night:
+		if world_id == "WorldIndustrial" and not night:
 			for part in _mesh_nodes(_sky):
 				if part.mesh.resource_name in ["SkyboxCityMountains", "SkyboxCityOilRig", "SkyboxCitySkyline"]:
 					part.hide()
 		_sky.scale = Vector3.ONE * 5.0
 		add_child(_sky)
+
+## Merged roam only: crossfade fog/background, swap the sky and the ambience loop.
+func set_region(id: String, instant := false) -> void:
+	if id == region or not is_instance_valid(environment_root):
+		return
+	region = id
+	var env := environment_root.environment
+	var definitions := _json("res://worlds/environment.json")
+	var settings: Dictionary = definitions.get("World%s%s" % [id, "Night" if night else "Day"], _settings)
+	var rgb: Array = settings.get("color", [108,146,180])
+	var color := Color8(int(rgb[0]), int(rgb[1]), int(rgb[2]))
+	var fog: Array = settings.get("fog", [100,800])
+	if _fade and _fade.is_valid():
+		_fade.kill()
+	_build_sky(str(settings.get("sky", "")), "World" + id)
+	if instant or not is_inside_tree():
+		_apply_horizon(color)
+		env.fog_depth_begin = fog[0]
+		env.fog_depth_end = fog[1]
+	else:
+		_fade = create_tween().set_parallel()
+		_fade.tween_method(_apply_horizon, env.background_color, color, 2.5)
+		_fade.tween_property(env, "fog_depth_begin", float(fog[0]), 2.5)
+		_fade.tween_property(env, "fog_depth_end", float(fog[1]), 2.5)
+	if _ambient:
+		_ambient.stream = _ambience(id)
+		if _ambient.stream and is_inside_tree():
+			_ambient.play()
+
+## Ambience loops may be Ogg Vorbis or WAV depending on the build; accept either.
+func _ambience(id: String) -> AudioStream:
+	for extension in ["ogg", "wav"]:
+		var path := "res://worlds/ambience/%s.%s" % [id, extension]
+		if ResourceLoader.exists(path):
+			return load(path)
+	return null
+
+func _apply_horizon(color: Color) -> void:
+	_horizon = color
+	var env := environment_root.environment
+	env.background_color = color
+	env.fog_light_color = color
+	for material in _materials.values():
+		if material is ShaderMaterial and material.shader == SKY_SURFACE:
+			material.set_shader_parameter("horizon", color)
 
 func _process(_delta: float) -> void:
 	if is_instance_valid(_sky):

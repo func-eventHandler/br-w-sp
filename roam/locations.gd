@@ -10,9 +10,22 @@ var locked_marker := ""
 var occupied := {}
 var clock := 0.0
 var materials := {}
+## Seamless world: one set of places for all regions. Closed toll gates become travel markers
+## that explain how to unlock the region behind them.
+var seamless := false
+var region := ""
+var closed_gates := {}
+## Places with vehicle switch markers: the regions plus the casino island's pier.
+const RoamSpace := preload("res://worlds/roam_space.gd")
+const SWITCH_PLACES := ["City","Desert","Snow","Jungle","Industrial","Casino"]
+## Casino island game markers (see roam/casino/casino.gd).
+const CASINO_GAMES := ["CasinoRoulette","CasinoBlackjack","CasinoSlots","CasinoBigSix","CasinoRaces","CasinoSunshine"]
+## Table games with a marker per seat (Casino<Game>Seat<n>); only seat 1 goes on the map.
+const CASINO_TABLES := ["CasinoRoulette","CasinoBlackjack","CasinoBigSix","CasinoPoker"]
 
-func build(world, driver, region: String) -> void:
+func build(world, driver, start_region: String) -> void:
 	player = driver
+	region = start_region
 	for key: String in world.markers:
 		var type := ""
 		var id := key.get_slice("_",0)
@@ -39,9 +52,17 @@ func build(world, driver, region: String) -> void:
 				var previous := {"SpecialMissionCoastGuard":"SpecialMissionSpeedBoat","SpecialMissionStealth":"SpecialMissionCoastGuard","SpecialMissionDogfight":"SpecialMissionConvoy","SpecialMissionAC130":"SpecialMissionDogfight"}
 				if previous.has(id) and not previous[id] in Campaign.state.specials:
 					continue
+			elif id == "CasinoIsland":
+				type = "island"
+				color = Color("#c0392b")
+			elif id in CASINO_GAMES or (id.begins_with("Casino") and "Seat" in id and id.get_slice("Seat", 0) in CASINO_TABLES):
+				type = "casino"
+				color = Color("#f2b84b")
 			elif id.begins_with(region + "To"):
 				type = "travel"
 				color = Color("#67c8f2")
+			elif (seamless or id.begins_with("Casino")) and switch_region(id) != "":
+				type = "switch"
 			elif id.begins_with(region) and "To" in id:
 				type = "switch"
 		if type == "":
@@ -55,6 +76,8 @@ func build(world, driver, region: String) -> void:
 				sprite.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 				sprite.no_depth_test = false
 				object = sprite
+			elif type == "island":
+				object = Node3D.new()      # map icon only
 			else:
 				var marker := MeshInstance3D.new()
 				var row := ["TicketMaster","SafeHouse","SprayShop","WeaponShop","TuneShop","event"].find(type)
@@ -75,10 +98,71 @@ func build(world, driver, region: String) -> void:
 			add_child(object)
 			object.position = pose.origin
 			places.append({"type":type,"id":id,"color":color,"node":object,"pos":pose.origin,"visible":true,
-				"permanent":permanent,"art":art,"return_at":0.0,"priority":SHOPS.has(type) or type == "event"})
+				"permanent":permanent,"art":art,"return_at":0.0,"priority":SHOPS.has(type) or type == "event",
+				"region":_progress_region(type, pose.origin),
+				"no_map":type == "casino" and "Seat" in id and not id.ends_with("Seat1")})
 			var item: Dictionary = places.back()
 			item.enter_squared = pow(trigger_distance(item), 2)
 			item.leave_squared = pow(leave_distance(item), 2)
+
+	for gate: String in closed_gates:
+		var marker := _marker_mesh(0)
+		marker.scale = Vector3(3.0,1.0,3.0)
+		add_child(marker)
+		marker.position = closed_gates[gate]
+		places.append({"type":"travel","id":gate,"color":Color("#67c8f2"),"node":marker,"pos":marker.position,"visible":true,
+			"permanent":false,"art":"","return_at":0.0,"priority":false})
+		var item: Dictionary = places.back()
+		item.enter_squared = pow(trigger_distance(item), 2)
+		item.leave_squared = pow(leave_distance(item), 2)
+
+	# Seamless world: every border crossing shows the neighbouring region's shield on the minimap
+	# (map icon only; closed gates above already have a working marker)
+	if seamless:
+		for key: String in world.markers:
+			if not (key.begins_with("Gate") and key.ends_with("_Marker")):
+				continue
+			var gate := key.trim_prefix("Gate").trim_suffix("_Marker")
+			if not "To" in gate or closed_gates.has(gate):
+				continue
+			var spot := Node3D.new()
+			add_child(spot)
+			spot.position = world.markers[key][0].origin
+			places.append({"type":"travel","id":gate,"color":Color("#67c8f2"),"node":spot,"pos":spot.position,"visible":true,
+				"permanent":true,"art":"","return_at":0.0,"priority":false,"map_only":true,"enter_squared":-1.0,"leave_squared":0.0})
+
+func _marker_mesh(row: int) -> MeshInstance3D:
+	var marker := MeshInstance3D.new()
+	if not materials.has(row):
+		var mat := ShaderMaterial.new()
+		mat.shader = preload("res://roam/marker.gdshader")
+		mat.set_shader_parameter("atlas",preload("res://roam/art/WorldMarker_Texture.png"))
+		mat.set_shader_parameter("row",float(row))
+		materials[row] = mat
+	marker.mesh = preload("res://roam/art/world_marker.obj")
+	marker.material_override = materials[row]
+	return marker
+
+## Seamless world: pickups, events and shops belong to the region they stand in and stay off
+## while it is locked (world_rules.gd). Switch, travel and casino markers always work.
+func _progress_region(type: String, pos: Vector3) -> String:
+	if not seamless or not (type == "pickup" or type == "event" or SHOPS.has(type)):
+		return ""
+	return RoamSpace.region_at(pos)
+
+func _locked(item: Dictionary) -> bool:
+	var r: String = item.get("region", "")
+	return r != "" and not Campaign.region_open(r)
+
+## The place prefix of a vehicle switch marker such as IndustrialCarToBoat, or "".
+func switch_region(id: String) -> String:
+	for prefix: String in SWITCH_PLACES:
+		if id.begins_with(prefix):
+			var rest := id.trim_prefix(prefix)
+			for body in ["Car","Boat","Helicopter"]:
+				if rest.begins_with(body + "To"):
+					return prefix
+	return ""
 
 func icon(id: String) -> String:
 	for key in ["TicketBoss","Ticket","CashStash","NuclearDetonator","TimeTrial","Demolition","Rampage","Intel","Nitro","Repair","Ammo","Detonator","Cash","Trophy"]:
@@ -87,6 +171,8 @@ func icon(id: String) -> String:
 	return "Information"
 
 func trigger_distance(item: Dictionary) -> float:
+	if item.type == "island":
+		return 0.0
 	if item.type == "travel":
 		return 8.75 if item.id.ends_with("ToJungle") else 15.0
 	return 5.5
@@ -111,8 +197,22 @@ func _physics_process(delta: float) -> void:
 	var at: Vector3 = player.global_position
 	var switch_prefix := str(Campaign.state.world) + str(Campaign.state.body) + "To"
 	for item in places:
+		if _locked(item):
+			# hidden from the world and the minimap until the region opens
+			item.node.hide()
+			if item.visible:
+				item.visible = false
+				item.locked_hidden = true
+			continue
+		if item.get("locked_hidden", false):
+			item.erase("locked_hidden")
+			item.visible = true
 		if item.type == "switch":
-			item.visible = str(item.id).begins_with(switch_prefix)
+			var id := str(item.id)
+			if seamless or id.begins_with("Casino"):
+				item.visible = id.trim_prefix(switch_region(id)).begins_with(str(Campaign.state.body) + "To")
+			else:
+				item.visible = id.begins_with(switch_prefix)
 			if not item.visible:
 				item.node.hide()
 				continue

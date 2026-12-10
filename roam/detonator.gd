@@ -2,6 +2,8 @@ extends Node
 
 ## ImpactTimeOn and RestoreCamera use real milliseconds while physics runs at 0.1×.
 const TARGETS := preload("res://roam/detonator_targets.json")
+## Nuclear detonator targets moved into seamless world coordinates by tools/roam_merge.
+const ROAM_TARGETS := preload("res://roam/detonator_targets_roam.json")
 var age := 0.0
 var duration := 5.0
 var next_object := 0
@@ -34,6 +36,8 @@ func begin(world,combat,player,display,id: String,pos: Vector3) -> void:
 	old_volume = AudioServer.get_bus_volume_db(0)
 	old_hud = hud.visible
 	var authored: Array = TARGETS.data.get(id,[])
+	if world.layout_id == "WorldRoam":
+		authored = ROAM_TARGETS.data.get(id,authored)
 	if id == "Detonator":
 		for site: Dictionary in TARGETS.data.get(world.layout_id,[]):
 			var xy: Array = site.at

@@ -135,6 +135,7 @@ func load_world(pursuit_heat := 0) -> void:
 	scene.arrival_heat = pursuit_heat
 	scene.shop_requested.connect(open_shop)
 	scene.briefing_requested.connect(briefing)
+	scene.casino_race_requested.connect(start_casino_race)
 	scene.pause_requested.connect(pause_game)
 	scene.travel_requested.connect(load_world.call_deferred)
 	Online.prepare_game(scene)
@@ -348,6 +349,31 @@ func start_race(id: String, from_toolkit := false) -> void:
 	if toolkit:
 		DebugTools.page="Race and AI"
 		DebugTools.open()
+
+## The Sunshine Cup from the casino causeway (roam/casino/sunshine_cup.gd). It runs like an
+## editor track, pays its own prize and returns to free roam where the player left.
+func start_casino_race() -> void:
+	if switching: return
+	switching = true
+	var cup := preload("res://roam/casino/sunshine_cup.gd")
+	var document := cup.document()
+	if is_instance_valid(scene) and scene.has_method("remember"): scene.remember()
+	var fade := preload("res://frontend/scene_fade.gd")
+	await fade.fade(overlays,1.0,0.5)
+	clear_scene()
+	scene = load("res://race/race.tscn").instantiate()
+	scene.configure_custom(document,Campaign.state.car,Campaign.loadout(Campaign.state.car))
+	scene.result_ready.connect(cup.pay,CONNECT_ONE_SHOT)
+	scene.finished.connect(func(outcome):
+		if outcome.get("retry",false): start_casino_race.call_deferred()
+		else: load_world.call_deferred(),CONNECT_ONE_SHOT)
+	GameAudio.play_song(document.event.Music)
+	var online := get_node_or_null("/root/Online")
+	if online: online.prepare_game(scene)
+	add_child(scene)
+	if not scene.loaded: await scene.playable
+	await fade.fade(overlays,0.0,0.25)
+	switching = false
 
 func launch_custom_track(document: Dictionary) -> void:
 	var script := preload("res://frontend/editor/track_document.gd")

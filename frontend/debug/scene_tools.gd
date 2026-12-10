@@ -41,6 +41,8 @@ func environment(ui) -> void:
 			func(region): game.change_world(region,"SafeHouse"); tool.close())
 		ui.number("Traffic speed (m/s)",game.traffic.cruising_speed,0,150,0.5,func(v): game.traffic.cruising_speed=v)
 		ui.number("Traffic range (m)",game.traffic.visible_range,20,1500,5,func(v): game.traffic.visible_range=v)
+		if game.casino:
+			ui.button("Casino sign: fire the Redeemer now",func(): game.casino.sign_show.launch(); tool.close())
 	if is_instance_valid(game.defenses):
 		ui.check("Turret targeting",game.defenses.is_physics_processing(),func(on): game.defenses.set_physics_process(on))
 

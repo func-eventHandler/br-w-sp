@@ -156,7 +156,7 @@ func statistics() -> Array:
 
 func trophies() -> Array:
 	return [state.wins.size() >= 36,state.specials.size() >= 13,state.cars.size() >= 15,
-		state.packages.size() >= 36,state.money >= 1000000000]
+		state.packages.size() >= 36,state.money - maxi(0,int(state.get("casino_net",0))) >= 1000000000]
 
 func region_open(id: String) -> bool:
 	return not REGION_KEYS.has(id) or REGION_KEYS[id] in state.specials
